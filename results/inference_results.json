@@ -1,0 +1,63 @@
+[
+  {
+    "document_type": "passport",
+    "image_path": "data/test_images/passport_02.jpg",
+    "extracted_data": {
+      "passport_no": "M70689098",
+      "surname": "LEE",
+      "given_names": "SUYEON",
+      "nationality": "REPUBLIC OF KOREA",
+      "date_of_birth": "02 JUL 1985",
+      "sex": "F",
+      "date_of_issue": "15 APR 2014",
+      "date_of_expiry": "15 APR 2024",
+      "authority": "MINISTRY OF FOREIGN AFFAIRS",
+      "mrz_line1": "PMKORLEEU",
+      "mrz_line2": "SUYEON"
+    },
+    "timestamp": "2026-02-01T19:36:27.794424"
+  },
+  {
+    "document_type": "airline_ticket",
+    "image_path": "data/test_images/airplane_ticket_02.jpg",
+    "extracted_data": {
+      "airline": "Delta",
+      "passenger_name": "Joshua",
+      "seat_number": "826",
+      "flight_number": "W0300",
+      "departure": {
+        "airport_code": "ATL",
+        "city": "Atlanta",
+        "date": "06/01",
+        "time": "08:00"
+      },
+      "arrival": {
+        "airport_code": "MSP",
+        "city": "Minneapolis",
+        "date": "06/01",
+        "time": "17:00"
+      },
+      "booking_reference": "WQL0JU54",
+      "ticket_type": "ELECTRONIC_TICKET",
+      "price": "28C"
+    },
+    "timestamp": "2026-02-01T19:36:57.765228"
+  },
+  {
+    "document_type": "hotel_booking",
+    "image_path": "data/test_images/hotel_confirm_02.jpg",
+    "extracted_data": {
+      "booking_id": "156.699.501",
+      "guest_name": "Dimitrios Buhalis",
+      "property": {
+        "name": "Best Western Hotel Elefant",
+        "address": "Sigmund-Haffner-Gasse 4, Salzburg, 5020, Austria"
+      },
+      "check_in_date": "Sunday, August 29, 2010",
+      "check_out_date": "Monday, August 30, 2010",
+      "room_type": "Single Room",
+      "total_price": "€119.00"
+    },
+    "timestamp": "2026-02-01T19:37:29.012371"
+  }
+]

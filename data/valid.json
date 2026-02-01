@@ -1,0 +1,494 @@
+[
+  {
+    "id": "passport_05",
+    "image": "data\\images\\passport_05.png",
+    "filename": "passport_05.png",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"P00040973\",\n  \"surname\": \"HARGEISA\",\n  \"given_names\": \"MUSTAFE\",\n  \"nationality\": \"Somaliland\",\n  \"date_of_birth\": \"01 JAN 2000\",\n  \"sex\": \"M\",\n  \"date_of_issue\": \"18 OCT 2023\",\n  \"date_of_expiry\": \"17 OCT 2028\",\n  \"authority\": \"Somaliland Immigration\",\n  \"mrz_line1\": \"P<RSLSOMALILAND<SPECIMEN< MUSTAFE\",\n  \"mrz_line2\": \"P00040973RSLO001018M2810179000003342\"\n}\n```\nThis JSON format includes all the passport information as requested.",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/passport_05.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"P00040973\",\n  \"surname\": \"HARGEISA\",\n  \"given_names\": \"MUSTAFE\",\n  \"nationality\": \"Somaliland\",\n  \"date_of_birth\": \"01 JAN 2000\",\n  \"sex\": \"M\",\n  \"date_of_issue\": \"18 OCT 2023\",\n  \"date_of_expiry\": \"17 OCT 2028\",\n  \"authority\": \"Somaliland Immigration\",\n  \"mrz_line1\": \"P<RSLSOMALILAND<SPECIMEN< MUSTAFE\",\n  \"mrz_line2\": \"P00040973RSLO001018M2810179000003342\"\n}\n```\nThis JSON format includes all the passport information as requested."
+      }
+    ]
+  },
+  {
+    "id": "passport_05_aug1",
+    "image": "data\\augmented\\passport_05_aug1.png",
+    "filename": "passport_05_aug1.png",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"P00040973\",\n  \"surname\": \"HARGEISA\",\n  \"given_names\": \"MUSTAFE\",\n  \"nationality\": \"Somaliland\",\n  \"date_of_birth\": \"01 JAN 2000\",\n  \"sex\": \"M\",\n  \"date_of_issue\": \"18 OCT 2023\",\n  \"date_of_expiry\": \"17 OCT 2028\",\n  \"authority\": \"Somaliland Immigration\",\n  \"mrz_line1\": \"P<RSLSOMALILAND<SPECIMEN< MUSTAFE\",\n  \"mrz_line2\": \"P00040973RSLO001018M2810179000003342\"\n}\n```\nThis JSON format includes all the passport information as requested.",
+    "is_augmented": true,
+    "source_image": "passport_05.png",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/passport_05_aug1.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"P00040973\",\n  \"surname\": \"HARGEISA\",\n  \"given_names\": \"MUSTAFE\",\n  \"nationality\": \"Somaliland\",\n  \"date_of_birth\": \"01 JAN 2000\",\n  \"sex\": \"M\",\n  \"date_of_issue\": \"18 OCT 2023\",\n  \"date_of_expiry\": \"17 OCT 2028\",\n  \"authority\": \"Somaliland Immigration\",\n  \"mrz_line1\": \"P<RSLSOMALILAND<SPECIMEN< MUSTAFE\",\n  \"mrz_line2\": \"P00040973RSLO001018M2810179000003342\"\n}\n```\nThis JSON format includes all the passport information as requested."
+      }
+    ]
+  },
+  {
+    "id": "passport_05_aug2",
+    "image": "data\\augmented\\passport_05_aug2.png",
+    "filename": "passport_05_aug2.png",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"P00040973\",\n  \"surname\": \"HARGEISA\",\n  \"given_names\": \"MUSTAFE\",\n  \"nationality\": \"Somaliland\",\n  \"date_of_birth\": \"01 JAN 2000\",\n  \"sex\": \"M\",\n  \"date_of_issue\": \"18 OCT 2023\",\n  \"date_of_expiry\": \"17 OCT 2028\",\n  \"authority\": \"Somaliland Immigration\",\n  \"mrz_line1\": \"P<RSLSOMALILAND<SPECIMEN< MUSTAFE\",\n  \"mrz_line2\": \"P00040973RSLO001018M2810179000003342\"\n}\n```\nThis JSON format includes all the passport information as requested.",
+    "is_augmented": true,
+    "source_image": "passport_05.png",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/passport_05_aug2.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"P00040973\",\n  \"surname\": \"HARGEISA\",\n  \"given_names\": \"MUSTAFE\",\n  \"nationality\": \"Somaliland\",\n  \"date_of_birth\": \"01 JAN 2000\",\n  \"sex\": \"M\",\n  \"date_of_issue\": \"18 OCT 2023\",\n  \"date_of_expiry\": \"17 OCT 2028\",\n  \"authority\": \"Somaliland Immigration\",\n  \"mrz_line1\": \"P<RSLSOMALILAND<SPECIMEN< MUSTAFE\",\n  \"mrz_line2\": \"P00040973RSLO001018M2810179000003342\"\n}\n```\nThis JSON format includes all the passport information as requested."
+      }
+    ]
+  },
+  {
+    "id": "passport_07",
+    "image": "data\\images\\passport_07.png",
+    "filename": "passport_07.png",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"E012345678\",\n  \"surname\": \"CHANG\",\n  \"given_names\": \"MEIFEN\",\n  \"nationality\": \"CHINESE\",\n  \"date_of_birth\": \"05 NOV 1985\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"06 04 2016\",\n  \"date_of_expiry\": \"03 04 2026\",\n  \"authority\": \"MPS Exit & Entry Administration\",\n  \"mrz_line1\": \"E012345678\",\n  \"mrz_line2\": \"CHN1234567A1234567ABCD1234567\",\n  \"mrz_line3\": \"12345678\",\n  \"mrz_line4\": \"CHN1234567A1234567ABCD1234567\"\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/passport_07.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"E012345678\",\n  \"surname\": \"CHANG\",\n  \"given_names\": \"MEIFEN\",\n  \"nationality\": \"CHINESE\",\n  \"date_of_birth\": \"05 NOV 1985\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"06 04 2016\",\n  \"date_of_expiry\": \"03 04 2026\",\n  \"authority\": \"MPS Exit & Entry Administration\",\n  \"mrz_line1\": \"E012345678\",\n  \"mrz_line2\": \"CHN1234567A1234567ABCD1234567\",\n  \"mrz_line3\": \"12345678\",\n  \"mrz_line4\": \"CHN1234567A1234567ABCD1234567\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "passport_07_aug1",
+    "image": "data\\augmented\\passport_07_aug1.png",
+    "filename": "passport_07_aug1.png",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"E012345678\",\n  \"surname\": \"CHANG\",\n  \"given_names\": \"MEIFEN\",\n  \"nationality\": \"CHINESE\",\n  \"date_of_birth\": \"05 NOV 1985\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"06 04 2016\",\n  \"date_of_expiry\": \"03 04 2026\",\n  \"authority\": \"MPS Exit & Entry Administration\",\n  \"mrz_line1\": \"E012345678\",\n  \"mrz_line2\": \"CHN1234567A1234567ABCD1234567\",\n  \"mrz_line3\": \"12345678\",\n  \"mrz_line4\": \"CHN1234567A1234567ABCD1234567\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "passport_07.png",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/passport_07_aug1.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"E012345678\",\n  \"surname\": \"CHANG\",\n  \"given_names\": \"MEIFEN\",\n  \"nationality\": \"CHINESE\",\n  \"date_of_birth\": \"05 NOV 1985\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"06 04 2016\",\n  \"date_of_expiry\": \"03 04 2026\",\n  \"authority\": \"MPS Exit & Entry Administration\",\n  \"mrz_line1\": \"E012345678\",\n  \"mrz_line2\": \"CHN1234567A1234567ABCD1234567\",\n  \"mrz_line3\": \"12345678\",\n  \"mrz_line4\": \"CHN1234567A1234567ABCD1234567\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "passport_07_aug2",
+    "image": "data\\augmented\\passport_07_aug2.png",
+    "filename": "passport_07_aug2.png",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"E012345678\",\n  \"surname\": \"CHANG\",\n  \"given_names\": \"MEIFEN\",\n  \"nationality\": \"CHINESE\",\n  \"date_of_birth\": \"05 NOV 1985\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"06 04 2016\",\n  \"date_of_expiry\": \"03 04 2026\",\n  \"authority\": \"MPS Exit & Entry Administration\",\n  \"mrz_line1\": \"E012345678\",\n  \"mrz_line2\": \"CHN1234567A1234567ABCD1234567\",\n  \"mrz_line3\": \"12345678\",\n  \"mrz_line4\": \"CHN1234567A1234567ABCD1234567\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "passport_07.png",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/passport_07_aug2.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"E012345678\",\n  \"surname\": \"CHANG\",\n  \"given_names\": \"MEIFEN\",\n  \"nationality\": \"CHINESE\",\n  \"date_of_birth\": \"05 NOV 1985\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"06 04 2016\",\n  \"date_of_expiry\": \"03 04 2026\",\n  \"authority\": \"MPS Exit & Entry Administration\",\n  \"mrz_line1\": \"E012345678\",\n  \"mrz_line2\": \"CHN1234567A1234567ABCD1234567\",\n  \"mrz_line3\": \"12345678\",\n  \"mrz_line4\": \"CHN1234567A1234567ABCD1234567\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_13",
+    "image": "data\\images\\hotel_confirm_13.jpg",
+    "filename": "hotel_confirm_13.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"2159.216.372\",\n  \"guest_name\": \"Rintu Saha\",\n  \"property\": {\n    \"name\": \"Golden Gate China Town Hotel\",\n    \"address\": \"No.129, Lanmadaw Road, Lanmadaw Township, Yangon downtown, 11111 Yangon, Myanmar\"\n  },\n  \"check_in_date\": \"22 APRIL\",\n  \"check_out_date\": \"30 APRIL\",\n  \"room_type\": \"Deluxe Twin Room\",\n  \"total_price\": \"17,830 USD\",\n  \"payment_info\": \"Visa, Mastercard, JCB\",\n  \"currency\": \"USD\",\n  \"exchange_rate\": \"1 USD = 16.96 INR\",\n  \"additional_info\": \"No additional supplements are added in this total.\",\n  \"hotel_policies\": {\n    \"guest_parking\": \"Free private parking is possible on site (reservation is not needed).\",\n    \"wifi\": \"WiFi is available in all areas and is free of charge.\"\n  }\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/hotel_confirm_13.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"2159.216.372\",\n  \"guest_name\": \"Rintu Saha\",\n  \"property\": {\n    \"name\": \"Golden Gate China Town Hotel\",\n    \"address\": \"No.129, Lanmadaw Road, Lanmadaw Township, Yangon downtown, 11111 Yangon, Myanmar\"\n  },\n  \"check_in_date\": \"22 APRIL\",\n  \"check_out_date\": \"30 APRIL\",\n  \"room_type\": \"Deluxe Twin Room\",\n  \"total_price\": \"17,830 USD\",\n  \"payment_info\": \"Visa, Mastercard, JCB\",\n  \"currency\": \"USD\",\n  \"exchange_rate\": \"1 USD = 16.96 INR\",\n  \"additional_info\": \"No additional supplements are added in this total.\",\n  \"hotel_policies\": {\n    \"guest_parking\": \"Free private parking is possible on site (reservation is not needed).\",\n    \"wifi\": \"WiFi is available in all areas and is free of charge.\"\n  }\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_13_aug1",
+    "image": "data\\augmented\\hotel_confirm_13_aug1.jpg",
+    "filename": "hotel_confirm_13_aug1.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"2159.216.372\",\n  \"guest_name\": \"Rintu Saha\",\n  \"property\": {\n    \"name\": \"Golden Gate China Town Hotel\",\n    \"address\": \"No.129, Lanmadaw Road, Lanmadaw Township, Yangon downtown, 11111 Yangon, Myanmar\"\n  },\n  \"check_in_date\": \"22 APRIL\",\n  \"check_out_date\": \"30 APRIL\",\n  \"room_type\": \"Deluxe Twin Room\",\n  \"total_price\": \"17,830 USD\",\n  \"payment_info\": \"Visa, Mastercard, JCB\",\n  \"currency\": \"USD\",\n  \"exchange_rate\": \"1 USD = 16.96 INR\",\n  \"additional_info\": \"No additional supplements are added in this total.\",\n  \"hotel_policies\": {\n    \"guest_parking\": \"Free private parking is possible on site (reservation is not needed).\",\n    \"wifi\": \"WiFi is available in all areas and is free of charge.\"\n  }\n}\n```",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_13.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_13_aug1.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"2159.216.372\",\n  \"guest_name\": \"Rintu Saha\",\n  \"property\": {\n    \"name\": \"Golden Gate China Town Hotel\",\n    \"address\": \"No.129, Lanmadaw Road, Lanmadaw Township, Yangon downtown, 11111 Yangon, Myanmar\"\n  },\n  \"check_in_date\": \"22 APRIL\",\n  \"check_out_date\": \"30 APRIL\",\n  \"room_type\": \"Deluxe Twin Room\",\n  \"total_price\": \"17,830 USD\",\n  \"payment_info\": \"Visa, Mastercard, JCB\",\n  \"currency\": \"USD\",\n  \"exchange_rate\": \"1 USD = 16.96 INR\",\n  \"additional_info\": \"No additional supplements are added in this total.\",\n  \"hotel_policies\": {\n    \"guest_parking\": \"Free private parking is possible on site (reservation is not needed).\",\n    \"wifi\": \"WiFi is available in all areas and is free of charge.\"\n  }\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_13_aug2",
+    "image": "data\\augmented\\hotel_confirm_13_aug2.jpg",
+    "filename": "hotel_confirm_13_aug2.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"2159.216.372\",\n  \"guest_name\": \"Rintu Saha\",\n  \"property\": {\n    \"name\": \"Golden Gate China Town Hotel\",\n    \"address\": \"No.129, Lanmadaw Road, Lanmadaw Township, Yangon downtown, 11111 Yangon, Myanmar\"\n  },\n  \"check_in_date\": \"22 APRIL\",\n  \"check_out_date\": \"30 APRIL\",\n  \"room_type\": \"Deluxe Twin Room\",\n  \"total_price\": \"17,830 USD\",\n  \"payment_info\": \"Visa, Mastercard, JCB\",\n  \"currency\": \"USD\",\n  \"exchange_rate\": \"1 USD = 16.96 INR\",\n  \"additional_info\": \"No additional supplements are added in this total.\",\n  \"hotel_policies\": {\n    \"guest_parking\": \"Free private parking is possible on site (reservation is not needed).\",\n    \"wifi\": \"WiFi is available in all areas and is free of charge.\"\n  }\n}\n```",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_13.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_13_aug2.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"2159.216.372\",\n  \"guest_name\": \"Rintu Saha\",\n  \"property\": {\n    \"name\": \"Golden Gate China Town Hotel\",\n    \"address\": \"No.129, Lanmadaw Road, Lanmadaw Township, Yangon downtown, 11111 Yangon, Myanmar\"\n  },\n  \"check_in_date\": \"22 APRIL\",\n  \"check_out_date\": \"30 APRIL\",\n  \"room_type\": \"Deluxe Twin Room\",\n  \"total_price\": \"17,830 USD\",\n  \"payment_info\": \"Visa, Mastercard, JCB\",\n  \"currency\": \"USD\",\n  \"exchange_rate\": \"1 USD = 16.96 INR\",\n  \"additional_info\": \"No additional supplements are added in this total.\",\n  \"hotel_policies\": {\n    \"guest_parking\": \"Free private parking is possible on site (reservation is not needed).\",\n    \"wifi\": \"WiFi is available in all areas and is free of charge.\"\n  }\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "airplane_ticket_02",
+    "image": "data\\images\\airplane_ticket_02.png",
+    "filename": "airplane_ticket_02.png",
+    "document_type": "airline_ticket",
+    "label": "```json\n{\n  \"airline\": \"Airline Name\",\n  \"passenger_name\": \"John Doe\",\n  \"flight_number\": \"F254\",\n  \"seat\": \"12A\",\n  \"gate\": \"02\",\n  \"departure\": {\n    \"airport_code\": \"JFK\",\n    \"city\": \"New York\",\n    \"date\": \"June 17, 2025\",\n    \"time\": \"08:30 AM\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"DXB\",\n    \"city\": \"Dubai\",\n    \"date\": \"June 17, 2025\",\n    \"time\": \"11:30 PM\"\n  },\n  \"booking_reference\": \"1234567890\",\n  \"confirmation_code\": \"XYZ12345678\"\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/airplane_ticket_02.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this airline_ticket document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"airline\": \"Airline Name\",\n  \"passenger_name\": \"John Doe\",\n  \"flight_number\": \"F254\",\n  \"seat\": \"12A\",\n  \"gate\": \"02\",\n  \"departure\": {\n    \"airport_code\": \"JFK\",\n    \"city\": \"New York\",\n    \"date\": \"June 17, 2025\",\n    \"time\": \"08:30 AM\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"DXB\",\n    \"city\": \"Dubai\",\n    \"date\": \"June 17, 2025\",\n    \"time\": \"11:30 PM\"\n  },\n  \"booking_reference\": \"1234567890\",\n  \"confirmation_code\": \"XYZ12345678\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "airplane_ticket_02_aug1",
+    "image": "data\\augmented\\airplane_ticket_02_aug1.png",
+    "filename": "airplane_ticket_02_aug1.png",
+    "document_type": "airline_ticket",
+    "label": "```json\n{\n  \"airline\": \"Airline Name\",\n  \"passenger_name\": \"John Doe\",\n  \"flight_number\": \"F254\",\n  \"seat\": \"12A\",\n  \"gate\": \"02\",\n  \"departure\": {\n    \"airport_code\": \"JFK\",\n    \"city\": \"New York\",\n    \"date\": \"June 17, 2025\",\n    \"time\": \"08:30 AM\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"DXB\",\n    \"city\": \"Dubai\",\n    \"date\": \"June 17, 2025\",\n    \"time\": \"11:30 PM\"\n  },\n  \"booking_reference\": \"1234567890\",\n  \"confirmation_code\": \"XYZ12345678\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "airplane_ticket_02.png",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/airplane_ticket_02_aug1.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this airline_ticket document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"airline\": \"Airline Name\",\n  \"passenger_name\": \"John Doe\",\n  \"flight_number\": \"F254\",\n  \"seat\": \"12A\",\n  \"gate\": \"02\",\n  \"departure\": {\n    \"airport_code\": \"JFK\",\n    \"city\": \"New York\",\n    \"date\": \"June 17, 2025\",\n    \"time\": \"08:30 AM\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"DXB\",\n    \"city\": \"Dubai\",\n    \"date\": \"June 17, 2025\",\n    \"time\": \"11:30 PM\"\n  },\n  \"booking_reference\": \"1234567890\",\n  \"confirmation_code\": \"XYZ12345678\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "airplane_ticket_02_aug2",
+    "image": "data\\augmented\\airplane_ticket_02_aug2.png",
+    "filename": "airplane_ticket_02_aug2.png",
+    "document_type": "airline_ticket",
+    "label": "```json\n{\n  \"airline\": \"Airline Name\",\n  \"passenger_name\": \"John Doe\",\n  \"flight_number\": \"F254\",\n  \"seat\": \"12A\",\n  \"gate\": \"02\",\n  \"departure\": {\n    \"airport_code\": \"JFK\",\n    \"city\": \"New York\",\n    \"date\": \"June 17, 2025\",\n    \"time\": \"08:30 AM\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"DXB\",\n    \"city\": \"Dubai\",\n    \"date\": \"June 17, 2025\",\n    \"time\": \"11:30 PM\"\n  },\n  \"booking_reference\": \"1234567890\",\n  \"confirmation_code\": \"XYZ12345678\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "airplane_ticket_02.png",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/airplane_ticket_02_aug2.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this airline_ticket document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"airline\": \"Airline Name\",\n  \"passenger_name\": \"John Doe\",\n  \"flight_number\": \"F254\",\n  \"seat\": \"12A\",\n  \"gate\": \"02\",\n  \"departure\": {\n    \"airport_code\": \"JFK\",\n    \"city\": \"New York\",\n    \"date\": \"June 17, 2025\",\n    \"time\": \"08:30 AM\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"DXB\",\n    \"city\": \"Dubai\",\n    \"date\": \"June 17, 2025\",\n    \"time\": \"11:30 PM\"\n  },\n  \"booking_reference\": \"1234567890\",\n  \"confirmation_code\": \"XYZ12345678\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "passport_01",
+    "image": "data\\images\\passport_01.png",
+    "filename": "passport_01.png",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"M91906698\",\n  \"surname\": \"HONG\",\n  \"given_names\": \"GILDONG\",\n  \"nationality\": \"KOREA\",\n  \"date_of_birth\": \"01 JAN 1988\",\n  \"sex\": \"M\",\n  \"date_of_issue\": \"21 DEC 2020\",\n  \"date_of_expiry\": \"21 DEC 2030\",\n  \"authority\": \"REPUBLIC OF KOREA\",\n  \"mrz_line1\": \"PMKORHONG\",\n  \"mrz_line2\": \"GILDONG\"\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/passport_01.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"M91906698\",\n  \"surname\": \"HONG\",\n  \"given_names\": \"GILDONG\",\n  \"nationality\": \"KOREA\",\n  \"date_of_birth\": \"01 JAN 1988\",\n  \"sex\": \"M\",\n  \"date_of_issue\": \"21 DEC 2020\",\n  \"date_of_expiry\": \"21 DEC 2030\",\n  \"authority\": \"REPUBLIC OF KOREA\",\n  \"mrz_line1\": \"PMKORHONG\",\n  \"mrz_line2\": \"GILDONG\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "passport_01_aug1",
+    "image": "data\\augmented\\passport_01_aug1.png",
+    "filename": "passport_01_aug1.png",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"M91906698\",\n  \"surname\": \"HONG\",\n  \"given_names\": \"GILDONG\",\n  \"nationality\": \"KOREA\",\n  \"date_of_birth\": \"01 JAN 1988\",\n  \"sex\": \"M\",\n  \"date_of_issue\": \"21 DEC 2020\",\n  \"date_of_expiry\": \"21 DEC 2030\",\n  \"authority\": \"REPUBLIC OF KOREA\",\n  \"mrz_line1\": \"PMKORHONG\",\n  \"mrz_line2\": \"GILDONG\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "passport_01.png",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/passport_01_aug1.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"M91906698\",\n  \"surname\": \"HONG\",\n  \"given_names\": \"GILDONG\",\n  \"nationality\": \"KOREA\",\n  \"date_of_birth\": \"01 JAN 1988\",\n  \"sex\": \"M\",\n  \"date_of_issue\": \"21 DEC 2020\",\n  \"date_of_expiry\": \"21 DEC 2030\",\n  \"authority\": \"REPUBLIC OF KOREA\",\n  \"mrz_line1\": \"PMKORHONG\",\n  \"mrz_line2\": \"GILDONG\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "passport_01_aug2",
+    "image": "data\\augmented\\passport_01_aug2.png",
+    "filename": "passport_01_aug2.png",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"M91906698\",\n  \"surname\": \"HONG\",\n  \"given_names\": \"GILDONG\",\n  \"nationality\": \"KOREA\",\n  \"date_of_birth\": \"01 JAN 1988\",\n  \"sex\": \"M\",\n  \"date_of_issue\": \"21 DEC 2020\",\n  \"date_of_expiry\": \"21 DEC 2030\",\n  \"authority\": \"REPUBLIC OF KOREA\",\n  \"mrz_line1\": \"PMKORHONG\",\n  \"mrz_line2\": \"GILDONG\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "passport_01.png",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/passport_01_aug2.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"M91906698\",\n  \"surname\": \"HONG\",\n  \"given_names\": \"GILDONG\",\n  \"nationality\": \"KOREA\",\n  \"date_of_birth\": \"01 JAN 1988\",\n  \"sex\": \"M\",\n  \"date_of_issue\": \"21 DEC 2020\",\n  \"date_of_expiry\": \"21 DEC 2030\",\n  \"authority\": \"REPUBLIC OF KOREA\",\n  \"mrz_line1\": \"PMKORHONG\",\n  \"mrz_line2\": \"GILDONG\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_09",
+    "image": "data\\images\\hotel_confirm_09.jpg",
+    "filename": "hotel_confirm_09.jpg",
+    "document_type": "hotel_booking",
+    "label": "Sure, here is the extracted hotel booking information in JSON format:\n\n```json\n{\n  \"booking_id\": \"2906220090357\",\n  \"guest_name\": \"Mr. jaikanth Dr\",\n  \"property\": {\n    \"name\": \"Hotel Aruna International\",\n    \"address\": \"22, Raja Bather St, behind Naidu Hall, Pondy Bazaar, Parthasarathi Puram, T. Nagar, Chennai, Tamil Nadu 600017, Chennai 600017\"\n  },\n  \"check_in_date\": \"30 Jun\",\n  \"check_out_date\": \"01 Jul\",\n  \"room_type\": \"Deluxe Double AC Room\",\n  \"total_price\": \"Rs.1,593\",\n  \"payment_info\": \"Rs.88\"\n}\n```\n\nThis JSON object captures all the details of the hotel booking, including the booking ID, guest name, property details, check-in and check-out dates, room type, total price, and payment information.",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/hotel_confirm_09.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "Sure, here is the extracted hotel booking information in JSON format:\n\n```json\n{\n  \"booking_id\": \"2906220090357\",\n  \"guest_name\": \"Mr. jaikanth Dr\",\n  \"property\": {\n    \"name\": \"Hotel Aruna International\",\n    \"address\": \"22, Raja Bather St, behind Naidu Hall, Pondy Bazaar, Parthasarathi Puram, T. Nagar, Chennai, Tamil Nadu 600017, Chennai 600017\"\n  },\n  \"check_in_date\": \"30 Jun\",\n  \"check_out_date\": \"01 Jul\",\n  \"room_type\": \"Deluxe Double AC Room\",\n  \"total_price\": \"Rs.1,593\",\n  \"payment_info\": \"Rs.88\"\n}\n```\n\nThis JSON object captures all the details of the hotel booking, including the booking ID, guest name, property details, check-in and check-out dates, room type, total price, and payment information."
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_09_aug1",
+    "image": "data\\augmented\\hotel_confirm_09_aug1.jpg",
+    "filename": "hotel_confirm_09_aug1.jpg",
+    "document_type": "hotel_booking",
+    "label": "Sure, here is the extracted hotel booking information in JSON format:\n\n```json\n{\n  \"booking_id\": \"2906220090357\",\n  \"guest_name\": \"Mr. jaikanth Dr\",\n  \"property\": {\n    \"name\": \"Hotel Aruna International\",\n    \"address\": \"22, Raja Bather St, behind Naidu Hall, Pondy Bazaar, Parthasarathi Puram, T. Nagar, Chennai, Tamil Nadu 600017, Chennai 600017\"\n  },\n  \"check_in_date\": \"30 Jun\",\n  \"check_out_date\": \"01 Jul\",\n  \"room_type\": \"Deluxe Double AC Room\",\n  \"total_price\": \"Rs.1,593\",\n  \"payment_info\": \"Rs.88\"\n}\n```\n\nThis JSON object captures all the details of the hotel booking, including the booking ID, guest name, property details, check-in and check-out dates, room type, total price, and payment information.",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_09.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_09_aug1.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "Sure, here is the extracted hotel booking information in JSON format:\n\n```json\n{\n  \"booking_id\": \"2906220090357\",\n  \"guest_name\": \"Mr. jaikanth Dr\",\n  \"property\": {\n    \"name\": \"Hotel Aruna International\",\n    \"address\": \"22, Raja Bather St, behind Naidu Hall, Pondy Bazaar, Parthasarathi Puram, T. Nagar, Chennai, Tamil Nadu 600017, Chennai 600017\"\n  },\n  \"check_in_date\": \"30 Jun\",\n  \"check_out_date\": \"01 Jul\",\n  \"room_type\": \"Deluxe Double AC Room\",\n  \"total_price\": \"Rs.1,593\",\n  \"payment_info\": \"Rs.88\"\n}\n```\n\nThis JSON object captures all the details of the hotel booking, including the booking ID, guest name, property details, check-in and check-out dates, room type, total price, and payment information."
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_09_aug2",
+    "image": "data\\augmented\\hotel_confirm_09_aug2.jpg",
+    "filename": "hotel_confirm_09_aug2.jpg",
+    "document_type": "hotel_booking",
+    "label": "Sure, here is the extracted hotel booking information in JSON format:\n\n```json\n{\n  \"booking_id\": \"2906220090357\",\n  \"guest_name\": \"Mr. jaikanth Dr\",\n  \"property\": {\n    \"name\": \"Hotel Aruna International\",\n    \"address\": \"22, Raja Bather St, behind Naidu Hall, Pondy Bazaar, Parthasarathi Puram, T. Nagar, Chennai, Tamil Nadu 600017, Chennai 600017\"\n  },\n  \"check_in_date\": \"30 Jun\",\n  \"check_out_date\": \"01 Jul\",\n  \"room_type\": \"Deluxe Double AC Room\",\n  \"total_price\": \"Rs.1,593\",\n  \"payment_info\": \"Rs.88\"\n}\n```\n\nThis JSON object captures all the details of the hotel booking, including the booking ID, guest name, property details, check-in and check-out dates, room type, total price, and payment information.",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_09.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_09_aug2.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "Sure, here is the extracted hotel booking information in JSON format:\n\n```json\n{\n  \"booking_id\": \"2906220090357\",\n  \"guest_name\": \"Mr. jaikanth Dr\",\n  \"property\": {\n    \"name\": \"Hotel Aruna International\",\n    \"address\": \"22, Raja Bather St, behind Naidu Hall, Pondy Bazaar, Parthasarathi Puram, T. Nagar, Chennai, Tamil Nadu 600017, Chennai 600017\"\n  },\n  \"check_in_date\": \"30 Jun\",\n  \"check_out_date\": \"01 Jul\",\n  \"room_type\": \"Deluxe Double AC Room\",\n  \"total_price\": \"Rs.1,593\",\n  \"payment_info\": \"Rs.88\"\n}\n```\n\nThis JSON object captures all the details of the hotel booking, including the booking ID, guest name, property details, check-in and check-out dates, room type, total price, and payment information."
+      }
+    ]
+  }
+]

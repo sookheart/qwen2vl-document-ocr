@@ -1,0 +1,1888 @@
+[
+  {
+    "id": "hotel_confirm_07",
+    "image": "data\\images\\hotel_confirm_07.jpg",
+    "filename": "hotel_confirm_07.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"1234567890\",\n  \"guest_name\": \"Pratik Naik\",\n  \"property\": {\n    \"name\": \"Radisson Hotel Udaipur\",\n    \"address\": \"Lakecity Mall, Ashok Nagar Main Road, Udaipur, 313001\"\n  },\n  \"check_in_date\": \"19 Aug 2024\",\n  \"check_out_date\": \"20 Aug 2024\",\n  \"room_type\": \"Standard Room\",\n  \"total_price\": \"1000\",\n  \"payment_info\": \"Visa\"\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/hotel_confirm_07.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"1234567890\",\n  \"guest_name\": \"Pratik Naik\",\n  \"property\": {\n    \"name\": \"Radisson Hotel Udaipur\",\n    \"address\": \"Lakecity Mall, Ashok Nagar Main Road, Udaipur, 313001\"\n  },\n  \"check_in_date\": \"19 Aug 2024\",\n  \"check_out_date\": \"20 Aug 2024\",\n  \"room_type\": \"Standard Room\",\n  \"total_price\": \"1000\",\n  \"payment_info\": \"Visa\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_07_aug1",
+    "image": "data\\augmented\\hotel_confirm_07_aug1.jpg",
+    "filename": "hotel_confirm_07_aug1.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"1234567890\",\n  \"guest_name\": \"Pratik Naik\",\n  \"property\": {\n    \"name\": \"Radisson Hotel Udaipur\",\n    \"address\": \"Lakecity Mall, Ashok Nagar Main Road, Udaipur, 313001\"\n  },\n  \"check_in_date\": \"19 Aug 2024\",\n  \"check_out_date\": \"20 Aug 2024\",\n  \"room_type\": \"Standard Room\",\n  \"total_price\": \"1000\",\n  \"payment_info\": \"Visa\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_07.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_07_aug1.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"1234567890\",\n  \"guest_name\": \"Pratik Naik\",\n  \"property\": {\n    \"name\": \"Radisson Hotel Udaipur\",\n    \"address\": \"Lakecity Mall, Ashok Nagar Main Road, Udaipur, 313001\"\n  },\n  \"check_in_date\": \"19 Aug 2024\",\n  \"check_out_date\": \"20 Aug 2024\",\n  \"room_type\": \"Standard Room\",\n  \"total_price\": \"1000\",\n  \"payment_info\": \"Visa\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_07_aug2",
+    "image": "data\\augmented\\hotel_confirm_07_aug2.jpg",
+    "filename": "hotel_confirm_07_aug2.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"1234567890\",\n  \"guest_name\": \"Pratik Naik\",\n  \"property\": {\n    \"name\": \"Radisson Hotel Udaipur\",\n    \"address\": \"Lakecity Mall, Ashok Nagar Main Road, Udaipur, 313001\"\n  },\n  \"check_in_date\": \"19 Aug 2024\",\n  \"check_out_date\": \"20 Aug 2024\",\n  \"room_type\": \"Standard Room\",\n  \"total_price\": \"1000\",\n  \"payment_info\": \"Visa\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_07.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_07_aug2.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"1234567890\",\n  \"guest_name\": \"Pratik Naik\",\n  \"property\": {\n    \"name\": \"Radisson Hotel Udaipur\",\n    \"address\": \"Lakecity Mall, Ashok Nagar Main Road, Udaipur, 313001\"\n  },\n  \"check_in_date\": \"19 Aug 2024\",\n  \"check_out_date\": \"20 Aug 2024\",\n  \"room_type\": \"Standard Room\",\n  \"total_price\": \"1000\",\n  \"payment_info\": \"Visa\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_03",
+    "image": "data\\images\\hotel_confirm_03.jpg",
+    "filename": "hotel_confirm_03.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"3C5854\",\n  \"guest_name\": \"Ms SAIESHA KEKI MISTRY\",\n  \"property\": {\n    \"name\": \"City Centre Apartments\",\n    \"address\": \"9 Parkway, London, England-NW1 7PG\"\n  },\n  \"check_in_date\": \"01 Jul 2023\",\n  \"check_out_date\": \"21 Jul 2023\",\n  \"room_type\": \"Apartment, 1 Bedroom(1 Double Bed and 1 Double Sofa Bed)\",\n  \"total_price\": \"INR 397241\",\n  \"payment_info\": \"INR 397241\"\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/hotel_confirm_03.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"3C5854\",\n  \"guest_name\": \"Ms SAIESHA KEKI MISTRY\",\n  \"property\": {\n    \"name\": \"City Centre Apartments\",\n    \"address\": \"9 Parkway, London, England-NW1 7PG\"\n  },\n  \"check_in_date\": \"01 Jul 2023\",\n  \"check_out_date\": \"21 Jul 2023\",\n  \"room_type\": \"Apartment, 1 Bedroom(1 Double Bed and 1 Double Sofa Bed)\",\n  \"total_price\": \"INR 397241\",\n  \"payment_info\": \"INR 397241\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_03_aug1",
+    "image": "data\\augmented\\hotel_confirm_03_aug1.jpg",
+    "filename": "hotel_confirm_03_aug1.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"3C5854\",\n  \"guest_name\": \"Ms SAIESHA KEKI MISTRY\",\n  \"property\": {\n    \"name\": \"City Centre Apartments\",\n    \"address\": \"9 Parkway, London, England-NW1 7PG\"\n  },\n  \"check_in_date\": \"01 Jul 2023\",\n  \"check_out_date\": \"21 Jul 2023\",\n  \"room_type\": \"Apartment, 1 Bedroom(1 Double Bed and 1 Double Sofa Bed)\",\n  \"total_price\": \"INR 397241\",\n  \"payment_info\": \"INR 397241\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_03.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_03_aug1.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"3C5854\",\n  \"guest_name\": \"Ms SAIESHA KEKI MISTRY\",\n  \"property\": {\n    \"name\": \"City Centre Apartments\",\n    \"address\": \"9 Parkway, London, England-NW1 7PG\"\n  },\n  \"check_in_date\": \"01 Jul 2023\",\n  \"check_out_date\": \"21 Jul 2023\",\n  \"room_type\": \"Apartment, 1 Bedroom(1 Double Bed and 1 Double Sofa Bed)\",\n  \"total_price\": \"INR 397241\",\n  \"payment_info\": \"INR 397241\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_03_aug2",
+    "image": "data\\augmented\\hotel_confirm_03_aug2.jpg",
+    "filename": "hotel_confirm_03_aug2.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"3C5854\",\n  \"guest_name\": \"Ms SAIESHA KEKI MISTRY\",\n  \"property\": {\n    \"name\": \"City Centre Apartments\",\n    \"address\": \"9 Parkway, London, England-NW1 7PG\"\n  },\n  \"check_in_date\": \"01 Jul 2023\",\n  \"check_out_date\": \"21 Jul 2023\",\n  \"room_type\": \"Apartment, 1 Bedroom(1 Double Bed and 1 Double Sofa Bed)\",\n  \"total_price\": \"INR 397241\",\n  \"payment_info\": \"INR 397241\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_03.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_03_aug2.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"3C5854\",\n  \"guest_name\": \"Ms SAIESHA KEKI MISTRY\",\n  \"property\": {\n    \"name\": \"City Centre Apartments\",\n    \"address\": \"9 Parkway, London, England-NW1 7PG\"\n  },\n  \"check_in_date\": \"01 Jul 2023\",\n  \"check_out_date\": \"21 Jul 2023\",\n  \"room_type\": \"Apartment, 1 Bedroom(1 Double Bed and 1 Double Sofa Bed)\",\n  \"total_price\": \"INR 397241\",\n  \"payment_info\": \"INR 397241\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "airplane_ticket_03",
+    "image": "data\\images\\airplane_ticket_03.jpg",
+    "filename": "airplane_ticket_03.jpg",
+    "document_type": "airline_ticket",
+    "label": "```json\n{\n  \"airline\": \"Sky Airlines\",\n  \"passenger_name\": \"Dave Green\",\n  \"flight_number\": \"A 0137\",\n  \"seat\": \"39F\",\n  \"gate\": \"18\",\n  \"departure\": {\n    \"airport_code\": \"NY\",\n    \"city\": \"New York\",\n    \"date\": \"25JUL\",\n    \"time\": \"10:30\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"LON\",\n    \"city\": \"London\",\n    \"date\": \"25JUL\",\n    \"time\": \"10:10\"\n  },\n  \"booking_reference\": \"A0137\",\n  \"confirmation_code\": \"CONF123456\"\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/airplane_ticket_03.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this airline_ticket document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"airline\": \"Sky Airlines\",\n  \"passenger_name\": \"Dave Green\",\n  \"flight_number\": \"A 0137\",\n  \"seat\": \"39F\",\n  \"gate\": \"18\",\n  \"departure\": {\n    \"airport_code\": \"NY\",\n    \"city\": \"New York\",\n    \"date\": \"25JUL\",\n    \"time\": \"10:30\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"LON\",\n    \"city\": \"London\",\n    \"date\": \"25JUL\",\n    \"time\": \"10:10\"\n  },\n  \"booking_reference\": \"A0137\",\n  \"confirmation_code\": \"CONF123456\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "airplane_ticket_03_aug1",
+    "image": "data\\augmented\\airplane_ticket_03_aug1.jpg",
+    "filename": "airplane_ticket_03_aug1.jpg",
+    "document_type": "airline_ticket",
+    "label": "```json\n{\n  \"airline\": \"Sky Airlines\",\n  \"passenger_name\": \"Dave Green\",\n  \"flight_number\": \"A 0137\",\n  \"seat\": \"39F\",\n  \"gate\": \"18\",\n  \"departure\": {\n    \"airport_code\": \"NY\",\n    \"city\": \"New York\",\n    \"date\": \"25JUL\",\n    \"time\": \"10:30\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"LON\",\n    \"city\": \"London\",\n    \"date\": \"25JUL\",\n    \"time\": \"10:10\"\n  },\n  \"booking_reference\": \"A0137\",\n  \"confirmation_code\": \"CONF123456\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "airplane_ticket_03.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/airplane_ticket_03_aug1.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this airline_ticket document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"airline\": \"Sky Airlines\",\n  \"passenger_name\": \"Dave Green\",\n  \"flight_number\": \"A 0137\",\n  \"seat\": \"39F\",\n  \"gate\": \"18\",\n  \"departure\": {\n    \"airport_code\": \"NY\",\n    \"city\": \"New York\",\n    \"date\": \"25JUL\",\n    \"time\": \"10:30\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"LON\",\n    \"city\": \"London\",\n    \"date\": \"25JUL\",\n    \"time\": \"10:10\"\n  },\n  \"booking_reference\": \"A0137\",\n  \"confirmation_code\": \"CONF123456\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "airplane_ticket_03_aug2",
+    "image": "data\\augmented\\airplane_ticket_03_aug2.jpg",
+    "filename": "airplane_ticket_03_aug2.jpg",
+    "document_type": "airline_ticket",
+    "label": "```json\n{\n  \"airline\": \"Sky Airlines\",\n  \"passenger_name\": \"Dave Green\",\n  \"flight_number\": \"A 0137\",\n  \"seat\": \"39F\",\n  \"gate\": \"18\",\n  \"departure\": {\n    \"airport_code\": \"NY\",\n    \"city\": \"New York\",\n    \"date\": \"25JUL\",\n    \"time\": \"10:30\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"LON\",\n    \"city\": \"London\",\n    \"date\": \"25JUL\",\n    \"time\": \"10:10\"\n  },\n  \"booking_reference\": \"A0137\",\n  \"confirmation_code\": \"CONF123456\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "airplane_ticket_03.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/airplane_ticket_03_aug2.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this airline_ticket document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"airline\": \"Sky Airlines\",\n  \"passenger_name\": \"Dave Green\",\n  \"flight_number\": \"A 0137\",\n  \"seat\": \"39F\",\n  \"gate\": \"18\",\n  \"departure\": {\n    \"airport_code\": \"NY\",\n    \"city\": \"New York\",\n    \"date\": \"25JUL\",\n    \"time\": \"10:30\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"LON\",\n    \"city\": \"London\",\n    \"date\": \"25JUL\",\n    \"time\": \"10:10\"\n  },\n  \"booking_reference\": \"A0137\",\n  \"confirmation_code\": \"CONF123456\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_12",
+    "image": "data\\images\\hotel_confirm_12.jpg",
+    "filename": "hotel_confirm_12.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"753453012\",\n  \"guest_name\": \"Chris Ian Gelaga\",\n  \"property\": {\n    \"name\": \"Sea Residences\",\n    \"address\": \"Sea Residences, Sunrise Drive, Mall of Asia, Manila Bay, Manila, Philippines, 1300 Manila Bay, Manila, Pilipinas\"\n  },\n  \"check_in_date\": \"December 29, 2022\",\n  \"check_out_date\": \"December 30, 2022\",\n  \"room_type\": \"Studio\",\n  \"total_price\": \"1529.10\",\n  \"payment_info\": \"Pay at the property\"\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/hotel_confirm_12.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"753453012\",\n  \"guest_name\": \"Chris Ian Gelaga\",\n  \"property\": {\n    \"name\": \"Sea Residences\",\n    \"address\": \"Sea Residences, Sunrise Drive, Mall of Asia, Manila Bay, Manila, Philippines, 1300 Manila Bay, Manila, Pilipinas\"\n  },\n  \"check_in_date\": \"December 29, 2022\",\n  \"check_out_date\": \"December 30, 2022\",\n  \"room_type\": \"Studio\",\n  \"total_price\": \"1529.10\",\n  \"payment_info\": \"Pay at the property\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_12_aug1",
+    "image": "data\\augmented\\hotel_confirm_12_aug1.jpg",
+    "filename": "hotel_confirm_12_aug1.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"753453012\",\n  \"guest_name\": \"Chris Ian Gelaga\",\n  \"property\": {\n    \"name\": \"Sea Residences\",\n    \"address\": \"Sea Residences, Sunrise Drive, Mall of Asia, Manila Bay, Manila, Philippines, 1300 Manila Bay, Manila, Pilipinas\"\n  },\n  \"check_in_date\": \"December 29, 2022\",\n  \"check_out_date\": \"December 30, 2022\",\n  \"room_type\": \"Studio\",\n  \"total_price\": \"1529.10\",\n  \"payment_info\": \"Pay at the property\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_12.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_12_aug1.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"753453012\",\n  \"guest_name\": \"Chris Ian Gelaga\",\n  \"property\": {\n    \"name\": \"Sea Residences\",\n    \"address\": \"Sea Residences, Sunrise Drive, Mall of Asia, Manila Bay, Manila, Philippines, 1300 Manila Bay, Manila, Pilipinas\"\n  },\n  \"check_in_date\": \"December 29, 2022\",\n  \"check_out_date\": \"December 30, 2022\",\n  \"room_type\": \"Studio\",\n  \"total_price\": \"1529.10\",\n  \"payment_info\": \"Pay at the property\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_12_aug2",
+    "image": "data\\augmented\\hotel_confirm_12_aug2.jpg",
+    "filename": "hotel_confirm_12_aug2.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"753453012\",\n  \"guest_name\": \"Chris Ian Gelaga\",\n  \"property\": {\n    \"name\": \"Sea Residences\",\n    \"address\": \"Sea Residences, Sunrise Drive, Mall of Asia, Manila Bay, Manila, Philippines, 1300 Manila Bay, Manila, Pilipinas\"\n  },\n  \"check_in_date\": \"December 29, 2022\",\n  \"check_out_date\": \"December 30, 2022\",\n  \"room_type\": \"Studio\",\n  \"total_price\": \"1529.10\",\n  \"payment_info\": \"Pay at the property\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_12.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_12_aug2.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"753453012\",\n  \"guest_name\": \"Chris Ian Gelaga\",\n  \"property\": {\n    \"name\": \"Sea Residences\",\n    \"address\": \"Sea Residences, Sunrise Drive, Mall of Asia, Manila Bay, Manila, Philippines, 1300 Manila Bay, Manila, Pilipinas\"\n  },\n  \"check_in_date\": \"December 29, 2022\",\n  \"check_out_date\": \"December 30, 2022\",\n  \"room_type\": \"Studio\",\n  \"total_price\": \"1529.10\",\n  \"payment_info\": \"Pay at the property\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_11",
+    "image": "data\\images\\hotel_confirm_11.jpg",
+    "filename": "hotel_confirm_11.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"1880\",\n  \"guest_name\": \"SOMBIR SOMBIR\",\n  \"property\": {\n    \"name\": \"ibis Styles East Perth\",\n    \"address\": \"69 Adelaide Terrace East Perth, East Perth, 6004, Australia\"\n  },\n  \"check_in_date\": \"22 May 2024\",\n  \"check_out_date\": \"31 May 2024\",\n  \"room_type\": \"Standard King Room\",\n  \"total_price\": \"78,177\",\n  \"payment_info\": \"American Express, Visa, Mastercard, Diners Club, Bankcard, Eftpos\",\n  \"currency_exchange_rate\": \"AUD\",\n  \"additional_info\": \"No meal option, no parking available, WiFi is available in all areas and is free of charge\",\n  \"hotel_policies\": {\n    \"guest_parking\": \"No parking available\",\n    \"wifi\": \"WiFi is available in all areas and is free of charge\"\n  }\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/hotel_confirm_11.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"1880\",\n  \"guest_name\": \"SOMBIR SOMBIR\",\n  \"property\": {\n    \"name\": \"ibis Styles East Perth\",\n    \"address\": \"69 Adelaide Terrace East Perth, East Perth, 6004, Australia\"\n  },\n  \"check_in_date\": \"22 May 2024\",\n  \"check_out_date\": \"31 May 2024\",\n  \"room_type\": \"Standard King Room\",\n  \"total_price\": \"78,177\",\n  \"payment_info\": \"American Express, Visa, Mastercard, Diners Club, Bankcard, Eftpos\",\n  \"currency_exchange_rate\": \"AUD\",\n  \"additional_info\": \"No meal option, no parking available, WiFi is available in all areas and is free of charge\",\n  \"hotel_policies\": {\n    \"guest_parking\": \"No parking available\",\n    \"wifi\": \"WiFi is available in all areas and is free of charge\"\n  }\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_11_aug1",
+    "image": "data\\augmented\\hotel_confirm_11_aug1.jpg",
+    "filename": "hotel_confirm_11_aug1.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"1880\",\n  \"guest_name\": \"SOMBIR SOMBIR\",\n  \"property\": {\n    \"name\": \"ibis Styles East Perth\",\n    \"address\": \"69 Adelaide Terrace East Perth, East Perth, 6004, Australia\"\n  },\n  \"check_in_date\": \"22 May 2024\",\n  \"check_out_date\": \"31 May 2024\",\n  \"room_type\": \"Standard King Room\",\n  \"total_price\": \"78,177\",\n  \"payment_info\": \"American Express, Visa, Mastercard, Diners Club, Bankcard, Eftpos\",\n  \"currency_exchange_rate\": \"AUD\",\n  \"additional_info\": \"No meal option, no parking available, WiFi is available in all areas and is free of charge\",\n  \"hotel_policies\": {\n    \"guest_parking\": \"No parking available\",\n    \"wifi\": \"WiFi is available in all areas and is free of charge\"\n  }\n}\n```",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_11.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_11_aug1.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"1880\",\n  \"guest_name\": \"SOMBIR SOMBIR\",\n  \"property\": {\n    \"name\": \"ibis Styles East Perth\",\n    \"address\": \"69 Adelaide Terrace East Perth, East Perth, 6004, Australia\"\n  },\n  \"check_in_date\": \"22 May 2024\",\n  \"check_out_date\": \"31 May 2024\",\n  \"room_type\": \"Standard King Room\",\n  \"total_price\": \"78,177\",\n  \"payment_info\": \"American Express, Visa, Mastercard, Diners Club, Bankcard, Eftpos\",\n  \"currency_exchange_rate\": \"AUD\",\n  \"additional_info\": \"No meal option, no parking available, WiFi is available in all areas and is free of charge\",\n  \"hotel_policies\": {\n    \"guest_parking\": \"No parking available\",\n    \"wifi\": \"WiFi is available in all areas and is free of charge\"\n  }\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_11_aug2",
+    "image": "data\\augmented\\hotel_confirm_11_aug2.jpg",
+    "filename": "hotel_confirm_11_aug2.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"1880\",\n  \"guest_name\": \"SOMBIR SOMBIR\",\n  \"property\": {\n    \"name\": \"ibis Styles East Perth\",\n    \"address\": \"69 Adelaide Terrace East Perth, East Perth, 6004, Australia\"\n  },\n  \"check_in_date\": \"22 May 2024\",\n  \"check_out_date\": \"31 May 2024\",\n  \"room_type\": \"Standard King Room\",\n  \"total_price\": \"78,177\",\n  \"payment_info\": \"American Express, Visa, Mastercard, Diners Club, Bankcard, Eftpos\",\n  \"currency_exchange_rate\": \"AUD\",\n  \"additional_info\": \"No meal option, no parking available, WiFi is available in all areas and is free of charge\",\n  \"hotel_policies\": {\n    \"guest_parking\": \"No parking available\",\n    \"wifi\": \"WiFi is available in all areas and is free of charge\"\n  }\n}\n```",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_11.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_11_aug2.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"1880\",\n  \"guest_name\": \"SOMBIR SOMBIR\",\n  \"property\": {\n    \"name\": \"ibis Styles East Perth\",\n    \"address\": \"69 Adelaide Terrace East Perth, East Perth, 6004, Australia\"\n  },\n  \"check_in_date\": \"22 May 2024\",\n  \"check_out_date\": \"31 May 2024\",\n  \"room_type\": \"Standard King Room\",\n  \"total_price\": \"78,177\",\n  \"payment_info\": \"American Express, Visa, Mastercard, Diners Club, Bankcard, Eftpos\",\n  \"currency_exchange_rate\": \"AUD\",\n  \"additional_info\": \"No meal option, no parking available, WiFi is available in all areas and is free of charge\",\n  \"hotel_policies\": {\n    \"guest_parking\": \"No parking available\",\n    \"wifi\": \"WiFi is available in all areas and is free of charge\"\n  }\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "passport_04",
+    "image": "data\\images\\passport_04.png",
+    "filename": "passport_04.png",
+    "document_type": "passport",
+    "label": "Here is the passport information in JSON format:\n\n```json\n{\n  \"passport_no\": \"P-UT001\",\n  \"surname\": \"UTOPIAN\",\n  \"given_names\": \"AMELLA\",\n  \"nationality\": \"UPT\",\n  \"date_of_birth\": \"13 APR 2022\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"17 AUG 2022\",\n  \"date_of_expiry\": \"17 AUG 2027\",\n  \"authority\": \"UPT\",\n  \"mrz_line1\": \"P UTOPIA\",\n  \"mrz_line2\": \"UT001\"\n}\n```\n\nNote: The MRZ (Machine Readable Zone) is a section of the passport that contains the passport number and other information that can be read by machines.",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/passport_04.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "Here is the passport information in JSON format:\n\n```json\n{\n  \"passport_no\": \"P-UT001\",\n  \"surname\": \"UTOPIAN\",\n  \"given_names\": \"AMELLA\",\n  \"nationality\": \"UPT\",\n  \"date_of_birth\": \"13 APR 2022\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"17 AUG 2022\",\n  \"date_of_expiry\": \"17 AUG 2027\",\n  \"authority\": \"UPT\",\n  \"mrz_line1\": \"P UTOPIA\",\n  \"mrz_line2\": \"UT001\"\n}\n```\n\nNote: The MRZ (Machine Readable Zone) is a section of the passport that contains the passport number and other information that can be read by machines."
+      }
+    ]
+  },
+  {
+    "id": "passport_04_aug1",
+    "image": "data\\augmented\\passport_04_aug1.png",
+    "filename": "passport_04_aug1.png",
+    "document_type": "passport",
+    "label": "Here is the passport information in JSON format:\n\n```json\n{\n  \"passport_no\": \"P-UT001\",\n  \"surname\": \"UTOPIAN\",\n  \"given_names\": \"AMELLA\",\n  \"nationality\": \"UPT\",\n  \"date_of_birth\": \"13 APR 2022\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"17 AUG 2022\",\n  \"date_of_expiry\": \"17 AUG 2027\",\n  \"authority\": \"UPT\",\n  \"mrz_line1\": \"P UTOPIA\",\n  \"mrz_line2\": \"UT001\"\n}\n```\n\nNote: The MRZ (Machine Readable Zone) is a section of the passport that contains the passport number and other information that can be read by machines.",
+    "is_augmented": true,
+    "source_image": "passport_04.png",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/passport_04_aug1.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "Here is the passport information in JSON format:\n\n```json\n{\n  \"passport_no\": \"P-UT001\",\n  \"surname\": \"UTOPIAN\",\n  \"given_names\": \"AMELLA\",\n  \"nationality\": \"UPT\",\n  \"date_of_birth\": \"13 APR 2022\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"17 AUG 2022\",\n  \"date_of_expiry\": \"17 AUG 2027\",\n  \"authority\": \"UPT\",\n  \"mrz_line1\": \"P UTOPIA\",\n  \"mrz_line2\": \"UT001\"\n}\n```\n\nNote: The MRZ (Machine Readable Zone) is a section of the passport that contains the passport number and other information that can be read by machines."
+      }
+    ]
+  },
+  {
+    "id": "passport_04_aug2",
+    "image": "data\\augmented\\passport_04_aug2.png",
+    "filename": "passport_04_aug2.png",
+    "document_type": "passport",
+    "label": "Here is the passport information in JSON format:\n\n```json\n{\n  \"passport_no\": \"P-UT001\",\n  \"surname\": \"UTOPIAN\",\n  \"given_names\": \"AMELLA\",\n  \"nationality\": \"UPT\",\n  \"date_of_birth\": \"13 APR 2022\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"17 AUG 2022\",\n  \"date_of_expiry\": \"17 AUG 2027\",\n  \"authority\": \"UPT\",\n  \"mrz_line1\": \"P UTOPIA\",\n  \"mrz_line2\": \"UT001\"\n}\n```\n\nNote: The MRZ (Machine Readable Zone) is a section of the passport that contains the passport number and other information that can be read by machines.",
+    "is_augmented": true,
+    "source_image": "passport_04.png",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/passport_04_aug2.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "Here is the passport information in JSON format:\n\n```json\n{\n  \"passport_no\": \"P-UT001\",\n  \"surname\": \"UTOPIAN\",\n  \"given_names\": \"AMELLA\",\n  \"nationality\": \"UPT\",\n  \"date_of_birth\": \"13 APR 2022\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"17 AUG 2022\",\n  \"date_of_expiry\": \"17 AUG 2027\",\n  \"authority\": \"UPT\",\n  \"mrz_line1\": \"P UTOPIA\",\n  \"mrz_line2\": \"UT001\"\n}\n```\n\nNote: The MRZ (Machine Readable Zone) is a section of the passport that contains the passport number and other information that can be read by machines."
+      }
+    ]
+  },
+  {
+    "id": "passport_03",
+    "image": "data\\images\\passport_03.png",
+    "filename": "passport_03.png",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"M123A45670KOR8702010F3008150V2000000000000000\",\n  \"surname\": \"HONG\",\n  \"given_names\": \"GILSOON\",\n  \"nationality\": \"REPUBLIC OF KOREA\",\n  \"date_of_birth\": \"01 02 1987\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"15 08 2020\",\n  \"date_of_expiry\": \"15 08 2030\",\n  \"authority\": \"MINISTRY OF FOREIGN AFFAIRS\",\n  \"mrz_line1\": \"PMKORHONG<<GILSOON<<\",\n  \"mrz_line2\": \"M123A45670KOR8702010F3008150V2000000000000000\"\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/passport_03.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"M123A45670KOR8702010F3008150V2000000000000000\",\n  \"surname\": \"HONG\",\n  \"given_names\": \"GILSOON\",\n  \"nationality\": \"REPUBLIC OF KOREA\",\n  \"date_of_birth\": \"01 02 1987\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"15 08 2020\",\n  \"date_of_expiry\": \"15 08 2030\",\n  \"authority\": \"MINISTRY OF FOREIGN AFFAIRS\",\n  \"mrz_line1\": \"PMKORHONG<<GILSOON<<\",\n  \"mrz_line2\": \"M123A45670KOR8702010F3008150V2000000000000000\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "passport_03_aug1",
+    "image": "data\\augmented\\passport_03_aug1.png",
+    "filename": "passport_03_aug1.png",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"M123A45670KOR8702010F3008150V2000000000000000\",\n  \"surname\": \"HONG\",\n  \"given_names\": \"GILSOON\",\n  \"nationality\": \"REPUBLIC OF KOREA\",\n  \"date_of_birth\": \"01 02 1987\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"15 08 2020\",\n  \"date_of_expiry\": \"15 08 2030\",\n  \"authority\": \"MINISTRY OF FOREIGN AFFAIRS\",\n  \"mrz_line1\": \"PMKORHONG<<GILSOON<<\",\n  \"mrz_line2\": \"M123A45670KOR8702010F3008150V2000000000000000\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "passport_03.png",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/passport_03_aug1.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"M123A45670KOR8702010F3008150V2000000000000000\",\n  \"surname\": \"HONG\",\n  \"given_names\": \"GILSOON\",\n  \"nationality\": \"REPUBLIC OF KOREA\",\n  \"date_of_birth\": \"01 02 1987\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"15 08 2020\",\n  \"date_of_expiry\": \"15 08 2030\",\n  \"authority\": \"MINISTRY OF FOREIGN AFFAIRS\",\n  \"mrz_line1\": \"PMKORHONG<<GILSOON<<\",\n  \"mrz_line2\": \"M123A45670KOR8702010F3008150V2000000000000000\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "passport_03_aug2",
+    "image": "data\\augmented\\passport_03_aug2.png",
+    "filename": "passport_03_aug2.png",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"M123A45670KOR8702010F3008150V2000000000000000\",\n  \"surname\": \"HONG\",\n  \"given_names\": \"GILSOON\",\n  \"nationality\": \"REPUBLIC OF KOREA\",\n  \"date_of_birth\": \"01 02 1987\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"15 08 2020\",\n  \"date_of_expiry\": \"15 08 2030\",\n  \"authority\": \"MINISTRY OF FOREIGN AFFAIRS\",\n  \"mrz_line1\": \"PMKORHONG<<GILSOON<<\",\n  \"mrz_line2\": \"M123A45670KOR8702010F3008150V2000000000000000\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "passport_03.png",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/passport_03_aug2.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"M123A45670KOR8702010F3008150V2000000000000000\",\n  \"surname\": \"HONG\",\n  \"given_names\": \"GILSOON\",\n  \"nationality\": \"REPUBLIC OF KOREA\",\n  \"date_of_birth\": \"01 02 1987\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"15 08 2020\",\n  \"date_of_expiry\": \"15 08 2030\",\n  \"authority\": \"MINISTRY OF FOREIGN AFFAIRS\",\n  \"mrz_line1\": \"PMKORHONG<<GILSOON<<\",\n  \"mrz_line2\": \"M123A45670KOR8702010F3008150V2000000000000000\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "airplane_ticket_05",
+    "image": "data\\images\\airplane_ticket_05.jpg",
+    "filename": "airplane_ticket_05.jpg",
+    "document_type": "airline_ticket",
+    "label": "```json\n{\n  \"airline\": \"Korean Air\",\n  \"passenger_name\": \"INFANT\",\n  \"flight_number\": \"83\",\n  \"seat\": \"W\",\n  \"gate\": \"83\",\n  \"departure\": {\n    \"airport_code\": \"IN\",\n    \"city\": \"KOR\",\n    \"date\": \"17 JUN '88\",\n    \"time\": \"12:07:63\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"IN\",\n    \"city\": \"KOR\",\n    \"date\": \"17 JUN '88\",\n    \"time\": \"12:07:63\"\n  },\n  \"booking_reference\": \"12607634\",\n  \"confirmation_code\": \"58\"\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/airplane_ticket_05.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this airline_ticket document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"airline\": \"Korean Air\",\n  \"passenger_name\": \"INFANT\",\n  \"flight_number\": \"83\",\n  \"seat\": \"W\",\n  \"gate\": \"83\",\n  \"departure\": {\n    \"airport_code\": \"IN\",\n    \"city\": \"KOR\",\n    \"date\": \"17 JUN '88\",\n    \"time\": \"12:07:63\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"IN\",\n    \"city\": \"KOR\",\n    \"date\": \"17 JUN '88\",\n    \"time\": \"12:07:63\"\n  },\n  \"booking_reference\": \"12607634\",\n  \"confirmation_code\": \"58\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "airplane_ticket_05_aug1",
+    "image": "data\\augmented\\airplane_ticket_05_aug1.jpg",
+    "filename": "airplane_ticket_05_aug1.jpg",
+    "document_type": "airline_ticket",
+    "label": "```json\n{\n  \"airline\": \"Korean Air\",\n  \"passenger_name\": \"INFANT\",\n  \"flight_number\": \"83\",\n  \"seat\": \"W\",\n  \"gate\": \"83\",\n  \"departure\": {\n    \"airport_code\": \"IN\",\n    \"city\": \"KOR\",\n    \"date\": \"17 JUN '88\",\n    \"time\": \"12:07:63\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"IN\",\n    \"city\": \"KOR\",\n    \"date\": \"17 JUN '88\",\n    \"time\": \"12:07:63\"\n  },\n  \"booking_reference\": \"12607634\",\n  \"confirmation_code\": \"58\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "airplane_ticket_05.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/airplane_ticket_05_aug1.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this airline_ticket document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"airline\": \"Korean Air\",\n  \"passenger_name\": \"INFANT\",\n  \"flight_number\": \"83\",\n  \"seat\": \"W\",\n  \"gate\": \"83\",\n  \"departure\": {\n    \"airport_code\": \"IN\",\n    \"city\": \"KOR\",\n    \"date\": \"17 JUN '88\",\n    \"time\": \"12:07:63\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"IN\",\n    \"city\": \"KOR\",\n    \"date\": \"17 JUN '88\",\n    \"time\": \"12:07:63\"\n  },\n  \"booking_reference\": \"12607634\",\n  \"confirmation_code\": \"58\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "airplane_ticket_05_aug2",
+    "image": "data\\augmented\\airplane_ticket_05_aug2.jpg",
+    "filename": "airplane_ticket_05_aug2.jpg",
+    "document_type": "airline_ticket",
+    "label": "```json\n{\n  \"airline\": \"Korean Air\",\n  \"passenger_name\": \"INFANT\",\n  \"flight_number\": \"83\",\n  \"seat\": \"W\",\n  \"gate\": \"83\",\n  \"departure\": {\n    \"airport_code\": \"IN\",\n    \"city\": \"KOR\",\n    \"date\": \"17 JUN '88\",\n    \"time\": \"12:07:63\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"IN\",\n    \"city\": \"KOR\",\n    \"date\": \"17 JUN '88\",\n    \"time\": \"12:07:63\"\n  },\n  \"booking_reference\": \"12607634\",\n  \"confirmation_code\": \"58\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "airplane_ticket_05.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/airplane_ticket_05_aug2.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this airline_ticket document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"airline\": \"Korean Air\",\n  \"passenger_name\": \"INFANT\",\n  \"flight_number\": \"83\",\n  \"seat\": \"W\",\n  \"gate\": \"83\",\n  \"departure\": {\n    \"airport_code\": \"IN\",\n    \"city\": \"KOR\",\n    \"date\": \"17 JUN '88\",\n    \"time\": \"12:07:63\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"IN\",\n    \"city\": \"KOR\",\n    \"date\": \"17 JUN '88\",\n    \"time\": \"12:07:63\"\n  },\n  \"booking_reference\": \"12607634\",\n  \"confirmation_code\": \"58\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "airplane_ticket_04",
+    "image": "data\\images\\airplane_ticket_04.jpg",
+    "filename": "airplane_ticket_04.jpg",
+    "document_type": "airline_ticket",
+    "label": "```json\n{\n  \"airline\": \"AirAsia\",\n  \"passenger_name\": \"Minwoong Lee\",\n  \"flight_number\": \"D7 509\",\n  \"seat\": \"29B\",\n  \"gate\": \"123\",\n  \"departure\": {\n    \"airport_code\": \"ICN\",\n    \"city\": \"Seoul\",\n    \"date\": \"25 12월 2025\",\n    \"time\": \"14:00\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"KUL\",\n    \"city\": \"Kuala Lumpur\",\n    \"date\": \"25 12월 2025\",\n    \"time\": \"14:00\"\n  },\n  \"booking_reference\": \"ZDII2G\",\n  \"confirmation_code\": \"199\"\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/airplane_ticket_04.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this airline_ticket document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"airline\": \"AirAsia\",\n  \"passenger_name\": \"Minwoong Lee\",\n  \"flight_number\": \"D7 509\",\n  \"seat\": \"29B\",\n  \"gate\": \"123\",\n  \"departure\": {\n    \"airport_code\": \"ICN\",\n    \"city\": \"Seoul\",\n    \"date\": \"25 12월 2025\",\n    \"time\": \"14:00\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"KUL\",\n    \"city\": \"Kuala Lumpur\",\n    \"date\": \"25 12월 2025\",\n    \"time\": \"14:00\"\n  },\n  \"booking_reference\": \"ZDII2G\",\n  \"confirmation_code\": \"199\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "airplane_ticket_04_aug1",
+    "image": "data\\augmented\\airplane_ticket_04_aug1.jpg",
+    "filename": "airplane_ticket_04_aug1.jpg",
+    "document_type": "airline_ticket",
+    "label": "```json\n{\n  \"airline\": \"AirAsia\",\n  \"passenger_name\": \"Minwoong Lee\",\n  \"flight_number\": \"D7 509\",\n  \"seat\": \"29B\",\n  \"gate\": \"123\",\n  \"departure\": {\n    \"airport_code\": \"ICN\",\n    \"city\": \"Seoul\",\n    \"date\": \"25 12월 2025\",\n    \"time\": \"14:00\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"KUL\",\n    \"city\": \"Kuala Lumpur\",\n    \"date\": \"25 12월 2025\",\n    \"time\": \"14:00\"\n  },\n  \"booking_reference\": \"ZDII2G\",\n  \"confirmation_code\": \"199\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "airplane_ticket_04.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/airplane_ticket_04_aug1.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this airline_ticket document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"airline\": \"AirAsia\",\n  \"passenger_name\": \"Minwoong Lee\",\n  \"flight_number\": \"D7 509\",\n  \"seat\": \"29B\",\n  \"gate\": \"123\",\n  \"departure\": {\n    \"airport_code\": \"ICN\",\n    \"city\": \"Seoul\",\n    \"date\": \"25 12월 2025\",\n    \"time\": \"14:00\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"KUL\",\n    \"city\": \"Kuala Lumpur\",\n    \"date\": \"25 12월 2025\",\n    \"time\": \"14:00\"\n  },\n  \"booking_reference\": \"ZDII2G\",\n  \"confirmation_code\": \"199\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "airplane_ticket_04_aug2",
+    "image": "data\\augmented\\airplane_ticket_04_aug2.jpg",
+    "filename": "airplane_ticket_04_aug2.jpg",
+    "document_type": "airline_ticket",
+    "label": "```json\n{\n  \"airline\": \"AirAsia\",\n  \"passenger_name\": \"Minwoong Lee\",\n  \"flight_number\": \"D7 509\",\n  \"seat\": \"29B\",\n  \"gate\": \"123\",\n  \"departure\": {\n    \"airport_code\": \"ICN\",\n    \"city\": \"Seoul\",\n    \"date\": \"25 12월 2025\",\n    \"time\": \"14:00\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"KUL\",\n    \"city\": \"Kuala Lumpur\",\n    \"date\": \"25 12월 2025\",\n    \"time\": \"14:00\"\n  },\n  \"booking_reference\": \"ZDII2G\",\n  \"confirmation_code\": \"199\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "airplane_ticket_04.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/airplane_ticket_04_aug2.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this airline_ticket document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"airline\": \"AirAsia\",\n  \"passenger_name\": \"Minwoong Lee\",\n  \"flight_number\": \"D7 509\",\n  \"seat\": \"29B\",\n  \"gate\": \"123\",\n  \"departure\": {\n    \"airport_code\": \"ICN\",\n    \"city\": \"Seoul\",\n    \"date\": \"25 12월 2025\",\n    \"time\": \"14:00\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"KUL\",\n    \"city\": \"Kuala Lumpur\",\n    \"date\": \"25 12월 2025\",\n    \"time\": \"14:00\"\n  },\n  \"booking_reference\": \"ZDII2G\",\n  \"confirmation_code\": \"199\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_04",
+    "image": "data\\images\\hotel_confirm_04.jpg",
+    "filename": "hotel_confirm_04.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"NH710658050282\",\n  \"guest_name\": \"Sushil Rawat\",\n  \"property\": {\n    \"name\": \"Blissful Loft, SINGAPORE\",\n    \"address\": \"33B Hong Kong Street, Singapore 059672, Clarke Quay, Singapore\"\n  },\n  \"check_in_date\": \"Sat, 02 May 2015 (02PM)\",\n  \"check_out_date\": \"Mon, 04 May 2015 (12PM)\",\n  \"room_type\": \"Shared dormitory, mixed dorm (18 persons)\",\n  \"total_price\": \"USD 36.44\",\n  \"payment_info\": \"Rs. 2317\"\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/hotel_confirm_04.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"NH710658050282\",\n  \"guest_name\": \"Sushil Rawat\",\n  \"property\": {\n    \"name\": \"Blissful Loft, SINGAPORE\",\n    \"address\": \"33B Hong Kong Street, Singapore 059672, Clarke Quay, Singapore\"\n  },\n  \"check_in_date\": \"Sat, 02 May 2015 (02PM)\",\n  \"check_out_date\": \"Mon, 04 May 2015 (12PM)\",\n  \"room_type\": \"Shared dormitory, mixed dorm (18 persons)\",\n  \"total_price\": \"USD 36.44\",\n  \"payment_info\": \"Rs. 2317\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_04_aug1",
+    "image": "data\\augmented\\hotel_confirm_04_aug1.jpg",
+    "filename": "hotel_confirm_04_aug1.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"NH710658050282\",\n  \"guest_name\": \"Sushil Rawat\",\n  \"property\": {\n    \"name\": \"Blissful Loft, SINGAPORE\",\n    \"address\": \"33B Hong Kong Street, Singapore 059672, Clarke Quay, Singapore\"\n  },\n  \"check_in_date\": \"Sat, 02 May 2015 (02PM)\",\n  \"check_out_date\": \"Mon, 04 May 2015 (12PM)\",\n  \"room_type\": \"Shared dormitory, mixed dorm (18 persons)\",\n  \"total_price\": \"USD 36.44\",\n  \"payment_info\": \"Rs. 2317\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_04.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_04_aug1.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"NH710658050282\",\n  \"guest_name\": \"Sushil Rawat\",\n  \"property\": {\n    \"name\": \"Blissful Loft, SINGAPORE\",\n    \"address\": \"33B Hong Kong Street, Singapore 059672, Clarke Quay, Singapore\"\n  },\n  \"check_in_date\": \"Sat, 02 May 2015 (02PM)\",\n  \"check_out_date\": \"Mon, 04 May 2015 (12PM)\",\n  \"room_type\": \"Shared dormitory, mixed dorm (18 persons)\",\n  \"total_price\": \"USD 36.44\",\n  \"payment_info\": \"Rs. 2317\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_04_aug2",
+    "image": "data\\augmented\\hotel_confirm_04_aug2.jpg",
+    "filename": "hotel_confirm_04_aug2.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"NH710658050282\",\n  \"guest_name\": \"Sushil Rawat\",\n  \"property\": {\n    \"name\": \"Blissful Loft, SINGAPORE\",\n    \"address\": \"33B Hong Kong Street, Singapore 059672, Clarke Quay, Singapore\"\n  },\n  \"check_in_date\": \"Sat, 02 May 2015 (02PM)\",\n  \"check_out_date\": \"Mon, 04 May 2015 (12PM)\",\n  \"room_type\": \"Shared dormitory, mixed dorm (18 persons)\",\n  \"total_price\": \"USD 36.44\",\n  \"payment_info\": \"Rs. 2317\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_04.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_04_aug2.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"NH710658050282\",\n  \"guest_name\": \"Sushil Rawat\",\n  \"property\": {\n    \"name\": \"Blissful Loft, SINGAPORE\",\n    \"address\": \"33B Hong Kong Street, Singapore 059672, Clarke Quay, Singapore\"\n  },\n  \"check_in_date\": \"Sat, 02 May 2015 (02PM)\",\n  \"check_out_date\": \"Mon, 04 May 2015 (12PM)\",\n  \"room_type\": \"Shared dormitory, mixed dorm (18 persons)\",\n  \"total_price\": \"USD 36.44\",\n  \"payment_info\": \"Rs. 2317\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "airplane_ticket_01",
+    "image": "data\\images\\airplane_ticket_01.jpg",
+    "filename": "airplane_ticket_01.jpg",
+    "document_type": "airline_ticket",
+    "label": "```json\n{\n  \"airline\": \"Korean Air\",\n  \"passenger_name\": \"MAREK/MARKMR\",\n  \"flight_number\": \"KE 072\",\n  \"seat\": \"41K\",\n  \"gate\": \"D58\",\n  \"departure\": {\n    \"airport_code\": \"ICN\",\n    \"city\": \"Seoul\",\n    \"date\": \"31AUG09\",\n    \"time\": \"14:20\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"YVR\",\n    \"city\": \"Siem Reap\",\n    \"date\": \"01SEP09\",\n    \"time\": \"18:45\"\n  },\n  \"booking_reference\": \"KE 072 Q 31AUG09\",\n  \"confirmation_code\": \"ETKT\"\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/airplane_ticket_01.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this airline_ticket document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"airline\": \"Korean Air\",\n  \"passenger_name\": \"MAREK/MARKMR\",\n  \"flight_number\": \"KE 072\",\n  \"seat\": \"41K\",\n  \"gate\": \"D58\",\n  \"departure\": {\n    \"airport_code\": \"ICN\",\n    \"city\": \"Seoul\",\n    \"date\": \"31AUG09\",\n    \"time\": \"14:20\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"YVR\",\n    \"city\": \"Siem Reap\",\n    \"date\": \"01SEP09\",\n    \"time\": \"18:45\"\n  },\n  \"booking_reference\": \"KE 072 Q 31AUG09\",\n  \"confirmation_code\": \"ETKT\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "airplane_ticket_01_aug1",
+    "image": "data\\augmented\\airplane_ticket_01_aug1.jpg",
+    "filename": "airplane_ticket_01_aug1.jpg",
+    "document_type": "airline_ticket",
+    "label": "```json\n{\n  \"airline\": \"Korean Air\",\n  \"passenger_name\": \"MAREK/MARKMR\",\n  \"flight_number\": \"KE 072\",\n  \"seat\": \"41K\",\n  \"gate\": \"D58\",\n  \"departure\": {\n    \"airport_code\": \"ICN\",\n    \"city\": \"Seoul\",\n    \"date\": \"31AUG09\",\n    \"time\": \"14:20\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"YVR\",\n    \"city\": \"Siem Reap\",\n    \"date\": \"01SEP09\",\n    \"time\": \"18:45\"\n  },\n  \"booking_reference\": \"KE 072 Q 31AUG09\",\n  \"confirmation_code\": \"ETKT\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "airplane_ticket_01.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/airplane_ticket_01_aug1.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this airline_ticket document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"airline\": \"Korean Air\",\n  \"passenger_name\": \"MAREK/MARKMR\",\n  \"flight_number\": \"KE 072\",\n  \"seat\": \"41K\",\n  \"gate\": \"D58\",\n  \"departure\": {\n    \"airport_code\": \"ICN\",\n    \"city\": \"Seoul\",\n    \"date\": \"31AUG09\",\n    \"time\": \"14:20\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"YVR\",\n    \"city\": \"Siem Reap\",\n    \"date\": \"01SEP09\",\n    \"time\": \"18:45\"\n  },\n  \"booking_reference\": \"KE 072 Q 31AUG09\",\n  \"confirmation_code\": \"ETKT\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "airplane_ticket_01_aug2",
+    "image": "data\\augmented\\airplane_ticket_01_aug2.jpg",
+    "filename": "airplane_ticket_01_aug2.jpg",
+    "document_type": "airline_ticket",
+    "label": "```json\n{\n  \"airline\": \"Korean Air\",\n  \"passenger_name\": \"MAREK/MARKMR\",\n  \"flight_number\": \"KE 072\",\n  \"seat\": \"41K\",\n  \"gate\": \"D58\",\n  \"departure\": {\n    \"airport_code\": \"ICN\",\n    \"city\": \"Seoul\",\n    \"date\": \"31AUG09\",\n    \"time\": \"14:20\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"YVR\",\n    \"city\": \"Siem Reap\",\n    \"date\": \"01SEP09\",\n    \"time\": \"18:45\"\n  },\n  \"booking_reference\": \"KE 072 Q 31AUG09\",\n  \"confirmation_code\": \"ETKT\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "airplane_ticket_01.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/airplane_ticket_01_aug2.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this airline_ticket document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"airline\": \"Korean Air\",\n  \"passenger_name\": \"MAREK/MARKMR\",\n  \"flight_number\": \"KE 072\",\n  \"seat\": \"41K\",\n  \"gate\": \"D58\",\n  \"departure\": {\n    \"airport_code\": \"ICN\",\n    \"city\": \"Seoul\",\n    \"date\": \"31AUG09\",\n    \"time\": \"14:20\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"YVR\",\n    \"city\": \"Siem Reap\",\n    \"date\": \"01SEP09\",\n    \"time\": \"18:45\"\n  },\n  \"booking_reference\": \"KE 072 Q 31AUG09\",\n  \"confirmation_code\": \"ETKT\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_14",
+    "image": "data\\images\\hotel_confirm_14.jpg",
+    "filename": "hotel_confirm_14.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"2903.102.809\",\n  \"guest_name\": \"Pratiyush Solomon\",\n  \"property\": {\n    \"name\": \"B&B Hotel Berlin Potsdamer Platz\",\n    \"address\": \"Potsdamer str. 90, Mitte, 10785, Berlin, Germany\"\n  },\n  \"check_in_date\": \"24 May\",\n  \"check_out_date\": \"24 November\",\n  \"room_type\": \"Single Room\",\n  \"total_price\": \"138,241\",\n  \"payment_info\": \"American Express, Visa, Mastercard, Maestro, EC-Card\"\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/hotel_confirm_14.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"2903.102.809\",\n  \"guest_name\": \"Pratiyush Solomon\",\n  \"property\": {\n    \"name\": \"B&B Hotel Berlin Potsdamer Platz\",\n    \"address\": \"Potsdamer str. 90, Mitte, 10785, Berlin, Germany\"\n  },\n  \"check_in_date\": \"24 May\",\n  \"check_out_date\": \"24 November\",\n  \"room_type\": \"Single Room\",\n  \"total_price\": \"138,241\",\n  \"payment_info\": \"American Express, Visa, Mastercard, Maestro, EC-Card\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_14_aug1",
+    "image": "data\\augmented\\hotel_confirm_14_aug1.jpg",
+    "filename": "hotel_confirm_14_aug1.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"2903.102.809\",\n  \"guest_name\": \"Pratiyush Solomon\",\n  \"property\": {\n    \"name\": \"B&B Hotel Berlin Potsdamer Platz\",\n    \"address\": \"Potsdamer str. 90, Mitte, 10785, Berlin, Germany\"\n  },\n  \"check_in_date\": \"24 May\",\n  \"check_out_date\": \"24 November\",\n  \"room_type\": \"Single Room\",\n  \"total_price\": \"138,241\",\n  \"payment_info\": \"American Express, Visa, Mastercard, Maestro, EC-Card\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_14.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_14_aug1.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"2903.102.809\",\n  \"guest_name\": \"Pratiyush Solomon\",\n  \"property\": {\n    \"name\": \"B&B Hotel Berlin Potsdamer Platz\",\n    \"address\": \"Potsdamer str. 90, Mitte, 10785, Berlin, Germany\"\n  },\n  \"check_in_date\": \"24 May\",\n  \"check_out_date\": \"24 November\",\n  \"room_type\": \"Single Room\",\n  \"total_price\": \"138,241\",\n  \"payment_info\": \"American Express, Visa, Mastercard, Maestro, EC-Card\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_14_aug2",
+    "image": "data\\augmented\\hotel_confirm_14_aug2.jpg",
+    "filename": "hotel_confirm_14_aug2.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"2903.102.809\",\n  \"guest_name\": \"Pratiyush Solomon\",\n  \"property\": {\n    \"name\": \"B&B Hotel Berlin Potsdamer Platz\",\n    \"address\": \"Potsdamer str. 90, Mitte, 10785, Berlin, Germany\"\n  },\n  \"check_in_date\": \"24 May\",\n  \"check_out_date\": \"24 November\",\n  \"room_type\": \"Single Room\",\n  \"total_price\": \"138,241\",\n  \"payment_info\": \"American Express, Visa, Mastercard, Maestro, EC-Card\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_14.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_14_aug2.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"2903.102.809\",\n  \"guest_name\": \"Pratiyush Solomon\",\n  \"property\": {\n    \"name\": \"B&B Hotel Berlin Potsdamer Platz\",\n    \"address\": \"Potsdamer str. 90, Mitte, 10785, Berlin, Germany\"\n  },\n  \"check_in_date\": \"24 May\",\n  \"check_out_date\": \"24 November\",\n  \"room_type\": \"Single Room\",\n  \"total_price\": \"138,241\",\n  \"payment_info\": \"American Express, Visa, Mastercard, Maestro, EC-Card\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_08",
+    "image": "data\\images\\hotel_confirm_08.jpg",
+    "filename": "hotel_confirm_08.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"ODB9LMRY\",\n  \"guest_name\": \"Alexander Rodriguez Delgado\",\n  \"property\": {\n    \"name\": \"Radisson Blu Hotel, Hamburg\",\n    \"address\": \"Congressplatz 2, Hamburg, D-20355\"\n  },\n  \"check_in_date\": \"19 Aug 2024 - 15:00 PM\",\n  \"check_out_date\": \"26 Aug 2024 - 12:00 PM\",\n  \"room_type\": \"7 nights\",\n  \"total_price\": \"1000\",\n  \"payment_info\": \"credit card\"\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/hotel_confirm_08.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"ODB9LMRY\",\n  \"guest_name\": \"Alexander Rodriguez Delgado\",\n  \"property\": {\n    \"name\": \"Radisson Blu Hotel, Hamburg\",\n    \"address\": \"Congressplatz 2, Hamburg, D-20355\"\n  },\n  \"check_in_date\": \"19 Aug 2024 - 15:00 PM\",\n  \"check_out_date\": \"26 Aug 2024 - 12:00 PM\",\n  \"room_type\": \"7 nights\",\n  \"total_price\": \"1000\",\n  \"payment_info\": \"credit card\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_08_aug1",
+    "image": "data\\augmented\\hotel_confirm_08_aug1.jpg",
+    "filename": "hotel_confirm_08_aug1.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"ODB9LMRY\",\n  \"guest_name\": \"Alexander Rodriguez Delgado\",\n  \"property\": {\n    \"name\": \"Radisson Blu Hotel, Hamburg\",\n    \"address\": \"Congressplatz 2, Hamburg, D-20355\"\n  },\n  \"check_in_date\": \"19 Aug 2024 - 15:00 PM\",\n  \"check_out_date\": \"26 Aug 2024 - 12:00 PM\",\n  \"room_type\": \"7 nights\",\n  \"total_price\": \"1000\",\n  \"payment_info\": \"credit card\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_08.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_08_aug1.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"ODB9LMRY\",\n  \"guest_name\": \"Alexander Rodriguez Delgado\",\n  \"property\": {\n    \"name\": \"Radisson Blu Hotel, Hamburg\",\n    \"address\": \"Congressplatz 2, Hamburg, D-20355\"\n  },\n  \"check_in_date\": \"19 Aug 2024 - 15:00 PM\",\n  \"check_out_date\": \"26 Aug 2024 - 12:00 PM\",\n  \"room_type\": \"7 nights\",\n  \"total_price\": \"1000\",\n  \"payment_info\": \"credit card\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_08_aug2",
+    "image": "data\\augmented\\hotel_confirm_08_aug2.jpg",
+    "filename": "hotel_confirm_08_aug2.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"ODB9LMRY\",\n  \"guest_name\": \"Alexander Rodriguez Delgado\",\n  \"property\": {\n    \"name\": \"Radisson Blu Hotel, Hamburg\",\n    \"address\": \"Congressplatz 2, Hamburg, D-20355\"\n  },\n  \"check_in_date\": \"19 Aug 2024 - 15:00 PM\",\n  \"check_out_date\": \"26 Aug 2024 - 12:00 PM\",\n  \"room_type\": \"7 nights\",\n  \"total_price\": \"1000\",\n  \"payment_info\": \"credit card\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_08.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_08_aug2.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"ODB9LMRY\",\n  \"guest_name\": \"Alexander Rodriguez Delgado\",\n  \"property\": {\n    \"name\": \"Radisson Blu Hotel, Hamburg\",\n    \"address\": \"Congressplatz 2, Hamburg, D-20355\"\n  },\n  \"check_in_date\": \"19 Aug 2024 - 15:00 PM\",\n  \"check_out_date\": \"26 Aug 2024 - 12:00 PM\",\n  \"room_type\": \"7 nights\",\n  \"total_price\": \"1000\",\n  \"payment_info\": \"credit card\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "passport_09",
+    "image": "data\\images\\passport_09.jpg",
+    "filename": "passport_09.jpg",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"340007237\",\n  \"surname\": \"HAPPY\",\n  \"given_names\": \"TRAVELER\",\n  \"nationality\": \"United States of America\",\n  \"date_of_birth\": \"04 JUL 1967\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"08 AUG 2006\",\n  \"date_of_expiry\": \"07 AUG 2016\",\n  \"authority\": \"United States\",\n  \"mrz_line1\": \"USA\",\n  \"mrz_line2\": \"TRAVELER\",\n  \"mrz\": \"USA TRAVELER HAPPY\",\n  \"country\": \"United States\"\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/passport_09.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"340007237\",\n  \"surname\": \"HAPPY\",\n  \"given_names\": \"TRAVELER\",\n  \"nationality\": \"United States of America\",\n  \"date_of_birth\": \"04 JUL 1967\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"08 AUG 2006\",\n  \"date_of_expiry\": \"07 AUG 2016\",\n  \"authority\": \"United States\",\n  \"mrz_line1\": \"USA\",\n  \"mrz_line2\": \"TRAVELER\",\n  \"mrz\": \"USA TRAVELER HAPPY\",\n  \"country\": \"United States\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "passport_09_aug1",
+    "image": "data\\augmented\\passport_09_aug1.jpg",
+    "filename": "passport_09_aug1.jpg",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"340007237\",\n  \"surname\": \"HAPPY\",\n  \"given_names\": \"TRAVELER\",\n  \"nationality\": \"United States of America\",\n  \"date_of_birth\": \"04 JUL 1967\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"08 AUG 2006\",\n  \"date_of_expiry\": \"07 AUG 2016\",\n  \"authority\": \"United States\",\n  \"mrz_line1\": \"USA\",\n  \"mrz_line2\": \"TRAVELER\",\n  \"mrz\": \"USA TRAVELER HAPPY\",\n  \"country\": \"United States\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "passport_09.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/passport_09_aug1.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"340007237\",\n  \"surname\": \"HAPPY\",\n  \"given_names\": \"TRAVELER\",\n  \"nationality\": \"United States of America\",\n  \"date_of_birth\": \"04 JUL 1967\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"08 AUG 2006\",\n  \"date_of_expiry\": \"07 AUG 2016\",\n  \"authority\": \"United States\",\n  \"mrz_line1\": \"USA\",\n  \"mrz_line2\": \"TRAVELER\",\n  \"mrz\": \"USA TRAVELER HAPPY\",\n  \"country\": \"United States\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "passport_09_aug2",
+    "image": "data\\augmented\\passport_09_aug2.jpg",
+    "filename": "passport_09_aug2.jpg",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"340007237\",\n  \"surname\": \"HAPPY\",\n  \"given_names\": \"TRAVELER\",\n  \"nationality\": \"United States of America\",\n  \"date_of_birth\": \"04 JUL 1967\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"08 AUG 2006\",\n  \"date_of_expiry\": \"07 AUG 2016\",\n  \"authority\": \"United States\",\n  \"mrz_line1\": \"USA\",\n  \"mrz_line2\": \"TRAVELER\",\n  \"mrz\": \"USA TRAVELER HAPPY\",\n  \"country\": \"United States\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "passport_09.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/passport_09_aug2.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"340007237\",\n  \"surname\": \"HAPPY\",\n  \"given_names\": \"TRAVELER\",\n  \"nationality\": \"United States of America\",\n  \"date_of_birth\": \"04 JUL 1967\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"08 AUG 2006\",\n  \"date_of_expiry\": \"07 AUG 2016\",\n  \"authority\": \"United States\",\n  \"mrz_line1\": \"USA\",\n  \"mrz_line2\": \"TRAVELER\",\n  \"mrz\": \"USA TRAVELER HAPPY\",\n  \"country\": \"United States\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_05",
+    "image": "data\\images\\hotel_confirm_05.jpg",
+    "filename": "hotel_confirm_05.jpg",
+    "document_type": "hotel_booking",
+    "label": "Here is the hotel booking information in JSON format:\n\n```json\n{\n  \"booking_id\": \"NH210285109336\",\n  \"guest_name\": \"Tapan Kumar Bagchi\",\n  \"property\": {\n    \"name\": \"Rose Valley Hotel\",\n    \"address\": \"Gaya Station road, Gaya, India\"\n  },\n  \"check_in_date\": \"2013-04-05\",\n  \"check_out_date\": \"2013-04-06\",\n  \"room_type\": \"Non AC\",\n  \"total_price\": 1100,\n  \"payment_info\": \"No Extra Charges\"\n}\n```\n\nThis JSON object captures all the relevant details from the email, including the booking ID, guest name, property details, check-in and check-out dates, room type, total price, and payment information.",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/hotel_confirm_05.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "Here is the hotel booking information in JSON format:\n\n```json\n{\n  \"booking_id\": \"NH210285109336\",\n  \"guest_name\": \"Tapan Kumar Bagchi\",\n  \"property\": {\n    \"name\": \"Rose Valley Hotel\",\n    \"address\": \"Gaya Station road, Gaya, India\"\n  },\n  \"check_in_date\": \"2013-04-05\",\n  \"check_out_date\": \"2013-04-06\",\n  \"room_type\": \"Non AC\",\n  \"total_price\": 1100,\n  \"payment_info\": \"No Extra Charges\"\n}\n```\n\nThis JSON object captures all the relevant details from the email, including the booking ID, guest name, property details, check-in and check-out dates, room type, total price, and payment information."
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_05_aug1",
+    "image": "data\\augmented\\hotel_confirm_05_aug1.jpg",
+    "filename": "hotel_confirm_05_aug1.jpg",
+    "document_type": "hotel_booking",
+    "label": "Here is the hotel booking information in JSON format:\n\n```json\n{\n  \"booking_id\": \"NH210285109336\",\n  \"guest_name\": \"Tapan Kumar Bagchi\",\n  \"property\": {\n    \"name\": \"Rose Valley Hotel\",\n    \"address\": \"Gaya Station road, Gaya, India\"\n  },\n  \"check_in_date\": \"2013-04-05\",\n  \"check_out_date\": \"2013-04-06\",\n  \"room_type\": \"Non AC\",\n  \"total_price\": 1100,\n  \"payment_info\": \"No Extra Charges\"\n}\n```\n\nThis JSON object captures all the relevant details from the email, including the booking ID, guest name, property details, check-in and check-out dates, room type, total price, and payment information.",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_05.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_05_aug1.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "Here is the hotel booking information in JSON format:\n\n```json\n{\n  \"booking_id\": \"NH210285109336\",\n  \"guest_name\": \"Tapan Kumar Bagchi\",\n  \"property\": {\n    \"name\": \"Rose Valley Hotel\",\n    \"address\": \"Gaya Station road, Gaya, India\"\n  },\n  \"check_in_date\": \"2013-04-05\",\n  \"check_out_date\": \"2013-04-06\",\n  \"room_type\": \"Non AC\",\n  \"total_price\": 1100,\n  \"payment_info\": \"No Extra Charges\"\n}\n```\n\nThis JSON object captures all the relevant details from the email, including the booking ID, guest name, property details, check-in and check-out dates, room type, total price, and payment information."
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_05_aug2",
+    "image": "data\\augmented\\hotel_confirm_05_aug2.jpg",
+    "filename": "hotel_confirm_05_aug2.jpg",
+    "document_type": "hotel_booking",
+    "label": "Here is the hotel booking information in JSON format:\n\n```json\n{\n  \"booking_id\": \"NH210285109336\",\n  \"guest_name\": \"Tapan Kumar Bagchi\",\n  \"property\": {\n    \"name\": \"Rose Valley Hotel\",\n    \"address\": \"Gaya Station road, Gaya, India\"\n  },\n  \"check_in_date\": \"2013-04-05\",\n  \"check_out_date\": \"2013-04-06\",\n  \"room_type\": \"Non AC\",\n  \"total_price\": 1100,\n  \"payment_info\": \"No Extra Charges\"\n}\n```\n\nThis JSON object captures all the relevant details from the email, including the booking ID, guest name, property details, check-in and check-out dates, room type, total price, and payment information.",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_05.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_05_aug2.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "Here is the hotel booking information in JSON format:\n\n```json\n{\n  \"booking_id\": \"NH210285109336\",\n  \"guest_name\": \"Tapan Kumar Bagchi\",\n  \"property\": {\n    \"name\": \"Rose Valley Hotel\",\n    \"address\": \"Gaya Station road, Gaya, India\"\n  },\n  \"check_in_date\": \"2013-04-05\",\n  \"check_out_date\": \"2013-04-06\",\n  \"room_type\": \"Non AC\",\n  \"total_price\": 1100,\n  \"payment_info\": \"No Extra Charges\"\n}\n```\n\nThis JSON object captures all the relevant details from the email, including the booking ID, guest name, property details, check-in and check-out dates, room type, total price, and payment information."
+      }
+    ]
+  },
+  {
+    "id": "passport_06",
+    "image": "data\\images\\passport_06.jpg",
+    "filename": "passport_06.jpg",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"P15008269M2\",\n  \"surname\": \"Delp\",\n  \"given_names\": \"Ephraim Benjamin\",\n  \"nationality\": \"United States of America\",\n  \"date_of_birth\": \"26 Aug 2015\",\n  \"sex\": \"M\",\n  \"date_of_issue\": \"21 Oct 2015\",\n  \"date_of_expiry\": \"20 Oct 2020\",\n  \"authority\": \"United States Department of State\",\n  \"mrz_line1\": \"USA\",\n  \"mrz_line2\": \"P<USADELP<<Ephraim<Benjamin<<<<<<<<<<<<<<<<<\",\n  \"mrz_line3\": \"P<USADELP<<Ephraim<Benjamin<<<<<<<<<<<<<<<<<\"\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/passport_06.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"P15008269M2\",\n  \"surname\": \"Delp\",\n  \"given_names\": \"Ephraim Benjamin\",\n  \"nationality\": \"United States of America\",\n  \"date_of_birth\": \"26 Aug 2015\",\n  \"sex\": \"M\",\n  \"date_of_issue\": \"21 Oct 2015\",\n  \"date_of_expiry\": \"20 Oct 2020\",\n  \"authority\": \"United States Department of State\",\n  \"mrz_line1\": \"USA\",\n  \"mrz_line2\": \"P<USADELP<<Ephraim<Benjamin<<<<<<<<<<<<<<<<<\",\n  \"mrz_line3\": \"P<USADELP<<Ephraim<Benjamin<<<<<<<<<<<<<<<<<\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "passport_06_aug1",
+    "image": "data\\augmented\\passport_06_aug1.jpg",
+    "filename": "passport_06_aug1.jpg",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"P15008269M2\",\n  \"surname\": \"Delp\",\n  \"given_names\": \"Ephraim Benjamin\",\n  \"nationality\": \"United States of America\",\n  \"date_of_birth\": \"26 Aug 2015\",\n  \"sex\": \"M\",\n  \"date_of_issue\": \"21 Oct 2015\",\n  \"date_of_expiry\": \"20 Oct 2020\",\n  \"authority\": \"United States Department of State\",\n  \"mrz_line1\": \"USA\",\n  \"mrz_line2\": \"P<USADELP<<Ephraim<Benjamin<<<<<<<<<<<<<<<<<\",\n  \"mrz_line3\": \"P<USADELP<<Ephraim<Benjamin<<<<<<<<<<<<<<<<<\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "passport_06.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/passport_06_aug1.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"P15008269M2\",\n  \"surname\": \"Delp\",\n  \"given_names\": \"Ephraim Benjamin\",\n  \"nationality\": \"United States of America\",\n  \"date_of_birth\": \"26 Aug 2015\",\n  \"sex\": \"M\",\n  \"date_of_issue\": \"21 Oct 2015\",\n  \"date_of_expiry\": \"20 Oct 2020\",\n  \"authority\": \"United States Department of State\",\n  \"mrz_line1\": \"USA\",\n  \"mrz_line2\": \"P<USADELP<<Ephraim<Benjamin<<<<<<<<<<<<<<<<<\",\n  \"mrz_line3\": \"P<USADELP<<Ephraim<Benjamin<<<<<<<<<<<<<<<<<\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "passport_06_aug2",
+    "image": "data\\augmented\\passport_06_aug2.jpg",
+    "filename": "passport_06_aug2.jpg",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"P15008269M2\",\n  \"surname\": \"Delp\",\n  \"given_names\": \"Ephraim Benjamin\",\n  \"nationality\": \"United States of America\",\n  \"date_of_birth\": \"26 Aug 2015\",\n  \"sex\": \"M\",\n  \"date_of_issue\": \"21 Oct 2015\",\n  \"date_of_expiry\": \"20 Oct 2020\",\n  \"authority\": \"United States Department of State\",\n  \"mrz_line1\": \"USA\",\n  \"mrz_line2\": \"P<USADELP<<Ephraim<Benjamin<<<<<<<<<<<<<<<<<\",\n  \"mrz_line3\": \"P<USADELP<<Ephraim<Benjamin<<<<<<<<<<<<<<<<<\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "passport_06.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/passport_06_aug2.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"P15008269M2\",\n  \"surname\": \"Delp\",\n  \"given_names\": \"Ephraim Benjamin\",\n  \"nationality\": \"United States of America\",\n  \"date_of_birth\": \"26 Aug 2015\",\n  \"sex\": \"M\",\n  \"date_of_issue\": \"21 Oct 2015\",\n  \"date_of_expiry\": \"20 Oct 2020\",\n  \"authority\": \"United States Department of State\",\n  \"mrz_line1\": \"USA\",\n  \"mrz_line2\": \"P<USADELP<<Ephraim<Benjamin<<<<<<<<<<<<<<<<<\",\n  \"mrz_line3\": \"P<USADELP<<Ephraim<Benjamin<<<<<<<<<<<<<<<<<\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_01",
+    "image": "data\\images\\hotel_confirm_01.png",
+    "filename": "hotel_confirm_01.png",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"615838684\",\n  \"guest_name\": \"LEE MINWOONG\",\n  \"property\": {\n    \"name\": \"Sokcho Padosori Pension\",\n    \"address\": \"41, Cheonghohaean-gil, Sokcho-si, Gangwon-do, Sokcho-si, South Korea, 24886\"\n  },\n  \"check_in_date\": \"August 23, 2021\",\n  \"check_out_date\": \"August 24, 2021\",\n  \"room_type\": \"Couple Room 403 (Ocean View)\",\n  \"total_price\": \"1000000\",\n  \"payment_info\": \"Visa\"\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/hotel_confirm_01.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"615838684\",\n  \"guest_name\": \"LEE MINWOONG\",\n  \"property\": {\n    \"name\": \"Sokcho Padosori Pension\",\n    \"address\": \"41, Cheonghohaean-gil, Sokcho-si, Gangwon-do, Sokcho-si, South Korea, 24886\"\n  },\n  \"check_in_date\": \"August 23, 2021\",\n  \"check_out_date\": \"August 24, 2021\",\n  \"room_type\": \"Couple Room 403 (Ocean View)\",\n  \"total_price\": \"1000000\",\n  \"payment_info\": \"Visa\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_01_aug1",
+    "image": "data\\augmented\\hotel_confirm_01_aug1.png",
+    "filename": "hotel_confirm_01_aug1.png",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"615838684\",\n  \"guest_name\": \"LEE MINWOONG\",\n  \"property\": {\n    \"name\": \"Sokcho Padosori Pension\",\n    \"address\": \"41, Cheonghohaean-gil, Sokcho-si, Gangwon-do, Sokcho-si, South Korea, 24886\"\n  },\n  \"check_in_date\": \"August 23, 2021\",\n  \"check_out_date\": \"August 24, 2021\",\n  \"room_type\": \"Couple Room 403 (Ocean View)\",\n  \"total_price\": \"1000000\",\n  \"payment_info\": \"Visa\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_01.png",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_01_aug1.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"615838684\",\n  \"guest_name\": \"LEE MINWOONG\",\n  \"property\": {\n    \"name\": \"Sokcho Padosori Pension\",\n    \"address\": \"41, Cheonghohaean-gil, Sokcho-si, Gangwon-do, Sokcho-si, South Korea, 24886\"\n  },\n  \"check_in_date\": \"August 23, 2021\",\n  \"check_out_date\": \"August 24, 2021\",\n  \"room_type\": \"Couple Room 403 (Ocean View)\",\n  \"total_price\": \"1000000\",\n  \"payment_info\": \"Visa\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_01_aug2",
+    "image": "data\\augmented\\hotel_confirm_01_aug2.png",
+    "filename": "hotel_confirm_01_aug2.png",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"615838684\",\n  \"guest_name\": \"LEE MINWOONG\",\n  \"property\": {\n    \"name\": \"Sokcho Padosori Pension\",\n    \"address\": \"41, Cheonghohaean-gil, Sokcho-si, Gangwon-do, Sokcho-si, South Korea, 24886\"\n  },\n  \"check_in_date\": \"August 23, 2021\",\n  \"check_out_date\": \"August 24, 2021\",\n  \"room_type\": \"Couple Room 403 (Ocean View)\",\n  \"total_price\": \"1000000\",\n  \"payment_info\": \"Visa\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_01.png",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_01_aug2.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"615838684\",\n  \"guest_name\": \"LEE MINWOONG\",\n  \"property\": {\n    \"name\": \"Sokcho Padosori Pension\",\n    \"address\": \"41, Cheonghohaean-gil, Sokcho-si, Gangwon-do, Sokcho-si, South Korea, 24886\"\n  },\n  \"check_in_date\": \"August 23, 2021\",\n  \"check_out_date\": \"August 24, 2021\",\n  \"room_type\": \"Couple Room 403 (Ocean View)\",\n  \"total_price\": \"1000000\",\n  \"payment_info\": \"Visa\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "airplane_ticket_06",
+    "image": "data\\images\\airplane_ticket_06.jpg",
+    "filename": "airplane_ticket_06.jpg",
+    "document_type": "airline_ticket",
+    "label": "```json\n{\n  \"airline\": \"AAA\",\n  \"passenger_name\": \"Bernard Smith\",\n  \"flight_number\": \"0000AB\",\n  \"seat\": \"1A\",\n  \"gate\": \"11\",\n  \"departure\": {\n    \"airport_code\": \"NYC\",\n    \"city\": \"New York\",\n    \"date\": \"July 25, 2030\",\n    \"time\": \"00:00 AM\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"LAS\",\n    \"city\": \"Las Vegas\",\n    \"date\": \"July 25, 2030\",\n    \"time\": \"00:00 AM\"\n  },\n  \"booking_reference\": \"AAA-BBB\",\n  \"confirmation_code\": \"00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/airplane_ticket_06.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this airline_ticket document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"airline\": \"AAA\",\n  \"passenger_name\": \"Bernard Smith\",\n  \"flight_number\": \"0000AB\",\n  \"seat\": \"1A\",\n  \"gate\": \"11\",\n  \"departure\": {\n    \"airport_code\": \"NYC\",\n    \"city\": \"New York\",\n    \"date\": \"July 25, 2030\",\n    \"time\": \"00:00 AM\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"LAS\",\n    \"city\": \"Las Vegas\",\n    \"date\": \"July 25, 2030\",\n    \"time\": \"00:00 AM\"\n  },\n  \"booking_reference\": \"AAA-BBB\",\n  \"confirmation_code\": \"00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "id": "airplane_ticket_06_aug1",
+    "image": "data\\augmented\\airplane_ticket_06_aug1.jpg",
+    "filename": "airplane_ticket_06_aug1.jpg",
+    "document_type": "airline_ticket",
+    "label": "```json\n{\n  \"airline\": \"AAA\",\n  \"passenger_name\": \"Bernard Smith\",\n  \"flight_number\": \"0000AB\",\n  \"seat\": \"1A\",\n  \"gate\": \"11\",\n  \"departure\": {\n    \"airport_code\": \"NYC\",\n    \"city\": \"New York\",\n    \"date\": \"July 25, 2030\",\n    \"time\": \"00:00 AM\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"LAS\",\n    \"city\": \"Las Vegas\",\n    \"date\": \"July 25, 2030\",\n    \"time\": \"00:00 AM\"\n  },\n  \"booking_reference\": \"AAA-BBB\",\n  \"confirmation_code\": \"00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "is_augmented": true,
+    "source_image": "airplane_ticket_06.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/airplane_ticket_06_aug1.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this airline_ticket document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"airline\": \"AAA\",\n  \"passenger_name\": \"Bernard Smith\",\n  \"flight_number\": \"0000AB\",\n  \"seat\": \"1A\",\n  \"gate\": \"11\",\n  \"departure\": {\n    \"airport_code\": \"NYC\",\n    \"city\": \"New York\",\n    \"date\": \"July 25, 2030\",\n    \"time\": \"00:00 AM\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"LAS\",\n    \"city\": \"Las Vegas\",\n    \"date\": \"July 25, 2030\",\n    \"time\": \"00:00 AM\"\n  },\n  \"booking_reference\": \"AAA-BBB\",\n  \"confirmation_code\": \"00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "id": "airplane_ticket_06_aug2",
+    "image": "data\\augmented\\airplane_ticket_06_aug2.jpg",
+    "filename": "airplane_ticket_06_aug2.jpg",
+    "document_type": "airline_ticket",
+    "label": "```json\n{\n  \"airline\": \"AAA\",\n  \"passenger_name\": \"Bernard Smith\",\n  \"flight_number\": \"0000AB\",\n  \"seat\": \"1A\",\n  \"gate\": \"11\",\n  \"departure\": {\n    \"airport_code\": \"NYC\",\n    \"city\": \"New York\",\n    \"date\": \"July 25, 2030\",\n    \"time\": \"00:00 AM\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"LAS\",\n    \"city\": \"Las Vegas\",\n    \"date\": \"July 25, 2030\",\n    \"time\": \"00:00 AM\"\n  },\n  \"booking_reference\": \"AAA-BBB\",\n  \"confirmation_code\": \"00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "is_augmented": true,
+    "source_image": "airplane_ticket_06.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/airplane_ticket_06_aug2.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this airline_ticket document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"airline\": \"AAA\",\n  \"passenger_name\": \"Bernard Smith\",\n  \"flight_number\": \"0000AB\",\n  \"seat\": \"1A\",\n  \"gate\": \"11\",\n  \"departure\": {\n    \"airport_code\": \"NYC\",\n    \"city\": \"New York\",\n    \"date\": \"July 25, 2030\",\n    \"time\": \"00:00 AM\"\n  },\n  \"arrival\": {\n    \"airport_code\": \"LAS\",\n    \"city\": \"Las Vegas\",\n    \"date\": \"July 25, 2030\",\n    \"time\": \"00:00 AM\"\n  },\n  \"booking_reference\": \"AAA-BBB\",\n  \"confirmation_code\": \"00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_02",
+    "image": "data\\images\\hotel_confirm_02.png",
+    "filename": "hotel_confirm_02.png",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"1025.774.642\",\n  \"guest_name\": \"Minatoku Takanawa\",\n  \"property\": {\n    \"name\": \"Shinagawa Prince Hotel N Tower\",\n    \"address\": \"品川プリンスホテルNタワー\"\n  },\n  \"check_in_date\": \"3월 8일\",\n  \"check_out_date\": \"3월 11일\",\n  \"room_type\": \"8\",\n  \"total_price\": \"¥533,473\",\n  \"payment_info\": \"일정 확인서, 예약 확인서, 예약 확인번호: 1025.774.642, PIN 코드: 2455\"\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/hotel_confirm_02.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"1025.774.642\",\n  \"guest_name\": \"Minatoku Takanawa\",\n  \"property\": {\n    \"name\": \"Shinagawa Prince Hotel N Tower\",\n    \"address\": \"品川プリンスホテルNタワー\"\n  },\n  \"check_in_date\": \"3월 8일\",\n  \"check_out_date\": \"3월 11일\",\n  \"room_type\": \"8\",\n  \"total_price\": \"¥533,473\",\n  \"payment_info\": \"일정 확인서, 예약 확인서, 예약 확인번호: 1025.774.642, PIN 코드: 2455\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_02_aug1",
+    "image": "data\\augmented\\hotel_confirm_02_aug1.png",
+    "filename": "hotel_confirm_02_aug1.png",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"1025.774.642\",\n  \"guest_name\": \"Minatoku Takanawa\",\n  \"property\": {\n    \"name\": \"Shinagawa Prince Hotel N Tower\",\n    \"address\": \"品川プリンスホテルNタワー\"\n  },\n  \"check_in_date\": \"3월 8일\",\n  \"check_out_date\": \"3월 11일\",\n  \"room_type\": \"8\",\n  \"total_price\": \"¥533,473\",\n  \"payment_info\": \"일정 확인서, 예약 확인서, 예약 확인번호: 1025.774.642, PIN 코드: 2455\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_02.png",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_02_aug1.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"1025.774.642\",\n  \"guest_name\": \"Minatoku Takanawa\",\n  \"property\": {\n    \"name\": \"Shinagawa Prince Hotel N Tower\",\n    \"address\": \"品川プリンスホテルNタワー\"\n  },\n  \"check_in_date\": \"3월 8일\",\n  \"check_out_date\": \"3월 11일\",\n  \"room_type\": \"8\",\n  \"total_price\": \"¥533,473\",\n  \"payment_info\": \"일정 확인서, 예약 확인서, 예약 확인번호: 1025.774.642, PIN 코드: 2455\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_02_aug2",
+    "image": "data\\augmented\\hotel_confirm_02_aug2.png",
+    "filename": "hotel_confirm_02_aug2.png",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"1025.774.642\",\n  \"guest_name\": \"Minatoku Takanawa\",\n  \"property\": {\n    \"name\": \"Shinagawa Prince Hotel N Tower\",\n    \"address\": \"品川プリンスホテルNタワー\"\n  },\n  \"check_in_date\": \"3월 8일\",\n  \"check_out_date\": \"3월 11일\",\n  \"room_type\": \"8\",\n  \"total_price\": \"¥533,473\",\n  \"payment_info\": \"일정 확인서, 예약 확인서, 예약 확인번호: 1025.774.642, PIN 코드: 2455\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_02.png",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_02_aug2.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"1025.774.642\",\n  \"guest_name\": \"Minatoku Takanawa\",\n  \"property\": {\n    \"name\": \"Shinagawa Prince Hotel N Tower\",\n    \"address\": \"品川プリンスホテルNタワー\"\n  },\n  \"check_in_date\": \"3월 8일\",\n  \"check_out_date\": \"3월 11일\",\n  \"room_type\": \"8\",\n  \"total_price\": \"¥533,473\",\n  \"payment_info\": \"일정 확인서, 예약 확인서, 예약 확인번호: 1025.774.642, PIN 코드: 2455\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_06",
+    "image": "data\\images\\hotel_confirm_06.jpg",
+    "filename": "hotel_confirm_06.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"2784.476.694\",\n  \"guest_name\": \"Vipul Rustagi\",\n  \"property\": {\n    \"name\": \"Lords Hotel\",\n    \"address\": \"20-22 Leinster Square, Westminster Borough, London, W2 4PR, United Kingdom\"\n  },\n  \"check_in_date\": \"10 MAY\",\n  \"check_out_date\": \"14 MAY\",\n  \"room_type\": \"Single Room\",\n  \"total_price\": \"30,885\",\n  \"payment_info\": \"Booking.com pays\",\n  \"additional_info\": \"Note that additional supplements (e.g. an extra bed) aren't added in this total.\",\n  \"cancellation_policy\": \"You can cancel for free until 2 days before arrival. If you cancel within 2 days of arrival, the cancellation fee will be the cost of the first night. If you don't show up, the no-show fee will be the same as the cancellation fee.\"\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/hotel_confirm_06.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"2784.476.694\",\n  \"guest_name\": \"Vipul Rustagi\",\n  \"property\": {\n    \"name\": \"Lords Hotel\",\n    \"address\": \"20-22 Leinster Square, Westminster Borough, London, W2 4PR, United Kingdom\"\n  },\n  \"check_in_date\": \"10 MAY\",\n  \"check_out_date\": \"14 MAY\",\n  \"room_type\": \"Single Room\",\n  \"total_price\": \"30,885\",\n  \"payment_info\": \"Booking.com pays\",\n  \"additional_info\": \"Note that additional supplements (e.g. an extra bed) aren't added in this total.\",\n  \"cancellation_policy\": \"You can cancel for free until 2 days before arrival. If you cancel within 2 days of arrival, the cancellation fee will be the cost of the first night. If you don't show up, the no-show fee will be the same as the cancellation fee.\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_06_aug1",
+    "image": "data\\augmented\\hotel_confirm_06_aug1.jpg",
+    "filename": "hotel_confirm_06_aug1.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"2784.476.694\",\n  \"guest_name\": \"Vipul Rustagi\",\n  \"property\": {\n    \"name\": \"Lords Hotel\",\n    \"address\": \"20-22 Leinster Square, Westminster Borough, London, W2 4PR, United Kingdom\"\n  },\n  \"check_in_date\": \"10 MAY\",\n  \"check_out_date\": \"14 MAY\",\n  \"room_type\": \"Single Room\",\n  \"total_price\": \"30,885\",\n  \"payment_info\": \"Booking.com pays\",\n  \"additional_info\": \"Note that additional supplements (e.g. an extra bed) aren't added in this total.\",\n  \"cancellation_policy\": \"You can cancel for free until 2 days before arrival. If you cancel within 2 days of arrival, the cancellation fee will be the cost of the first night. If you don't show up, the no-show fee will be the same as the cancellation fee.\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_06.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_06_aug1.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"2784.476.694\",\n  \"guest_name\": \"Vipul Rustagi\",\n  \"property\": {\n    \"name\": \"Lords Hotel\",\n    \"address\": \"20-22 Leinster Square, Westminster Borough, London, W2 4PR, United Kingdom\"\n  },\n  \"check_in_date\": \"10 MAY\",\n  \"check_out_date\": \"14 MAY\",\n  \"room_type\": \"Single Room\",\n  \"total_price\": \"30,885\",\n  \"payment_info\": \"Booking.com pays\",\n  \"additional_info\": \"Note that additional supplements (e.g. an extra bed) aren't added in this total.\",\n  \"cancellation_policy\": \"You can cancel for free until 2 days before arrival. If you cancel within 2 days of arrival, the cancellation fee will be the cost of the first night. If you don't show up, the no-show fee will be the same as the cancellation fee.\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_06_aug2",
+    "image": "data\\augmented\\hotel_confirm_06_aug2.jpg",
+    "filename": "hotel_confirm_06_aug2.jpg",
+    "document_type": "hotel_booking",
+    "label": "```json\n{\n  \"booking_id\": \"2784.476.694\",\n  \"guest_name\": \"Vipul Rustagi\",\n  \"property\": {\n    \"name\": \"Lords Hotel\",\n    \"address\": \"20-22 Leinster Square, Westminster Borough, London, W2 4PR, United Kingdom\"\n  },\n  \"check_in_date\": \"10 MAY\",\n  \"check_out_date\": \"14 MAY\",\n  \"room_type\": \"Single Room\",\n  \"total_price\": \"30,885\",\n  \"payment_info\": \"Booking.com pays\",\n  \"additional_info\": \"Note that additional supplements (e.g. an extra bed) aren't added in this total.\",\n  \"cancellation_policy\": \"You can cancel for free until 2 days before arrival. If you cancel within 2 days of arrival, the cancellation fee will be the cost of the first night. If you don't show up, the no-show fee will be the same as the cancellation fee.\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_06.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_06_aug2.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"booking_id\": \"2784.476.694\",\n  \"guest_name\": \"Vipul Rustagi\",\n  \"property\": {\n    \"name\": \"Lords Hotel\",\n    \"address\": \"20-22 Leinster Square, Westminster Borough, London, W2 4PR, United Kingdom\"\n  },\n  \"check_in_date\": \"10 MAY\",\n  \"check_out_date\": \"14 MAY\",\n  \"room_type\": \"Single Room\",\n  \"total_price\": \"30,885\",\n  \"payment_info\": \"Booking.com pays\",\n  \"additional_info\": \"Note that additional supplements (e.g. an extra bed) aren't added in this total.\",\n  \"cancellation_policy\": \"You can cancel for free until 2 days before arrival. If you cancel within 2 days of arrival, the cancellation fee will be the cost of the first night. If you don't show up, the no-show fee will be the same as the cancellation fee.\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "passport_08",
+    "image": "data\\images\\passport_08.jpg",
+    "filename": "passport_08.jpg",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"999072796\",\n  \"surname\": \"SMITH\",\n  \"given_names\": \"ANGELA ZOE\",\n  \"nationality\": \"BRITISH\",\n  \"date_of_birth\": \"19 AUG / AUG 73\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"04 JUL / JUL 18\",\n  \"date_of_expiry\": \"04 JUL / JUL 28\",\n  \"authority\": \"HMPO\",\n  \"mrz_line1\": \"P<GBPANGELAZOE<SMITH\",\n  \"mrz_line2\": \"9990727964GBR7308196F2807041\"\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/passport_08.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"999072796\",\n  \"surname\": \"SMITH\",\n  \"given_names\": \"ANGELA ZOE\",\n  \"nationality\": \"BRITISH\",\n  \"date_of_birth\": \"19 AUG / AUG 73\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"04 JUL / JUL 18\",\n  \"date_of_expiry\": \"04 JUL / JUL 28\",\n  \"authority\": \"HMPO\",\n  \"mrz_line1\": \"P<GBPANGELAZOE<SMITH\",\n  \"mrz_line2\": \"9990727964GBR7308196F2807041\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "passport_08_aug1",
+    "image": "data\\augmented\\passport_08_aug1.jpg",
+    "filename": "passport_08_aug1.jpg",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"999072796\",\n  \"surname\": \"SMITH\",\n  \"given_names\": \"ANGELA ZOE\",\n  \"nationality\": \"BRITISH\",\n  \"date_of_birth\": \"19 AUG / AUG 73\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"04 JUL / JUL 18\",\n  \"date_of_expiry\": \"04 JUL / JUL 28\",\n  \"authority\": \"HMPO\",\n  \"mrz_line1\": \"P<GBPANGELAZOE<SMITH\",\n  \"mrz_line2\": \"9990727964GBR7308196F2807041\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "passport_08.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/passport_08_aug1.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"999072796\",\n  \"surname\": \"SMITH\",\n  \"given_names\": \"ANGELA ZOE\",\n  \"nationality\": \"BRITISH\",\n  \"date_of_birth\": \"19 AUG / AUG 73\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"04 JUL / JUL 18\",\n  \"date_of_expiry\": \"04 JUL / JUL 28\",\n  \"authority\": \"HMPO\",\n  \"mrz_line1\": \"P<GBPANGELAZOE<SMITH\",\n  \"mrz_line2\": \"9990727964GBR7308196F2807041\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "passport_08_aug2",
+    "image": "data\\augmented\\passport_08_aug2.jpg",
+    "filename": "passport_08_aug2.jpg",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"999072796\",\n  \"surname\": \"SMITH\",\n  \"given_names\": \"ANGELA ZOE\",\n  \"nationality\": \"BRITISH\",\n  \"date_of_birth\": \"19 AUG / AUG 73\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"04 JUL / JUL 18\",\n  \"date_of_expiry\": \"04 JUL / JUL 28\",\n  \"authority\": \"HMPO\",\n  \"mrz_line1\": \"P<GBPANGELAZOE<SMITH\",\n  \"mrz_line2\": \"9990727964GBR7308196F2807041\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "passport_08.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/passport_08_aug2.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"999072796\",\n  \"surname\": \"SMITH\",\n  \"given_names\": \"ANGELA ZOE\",\n  \"nationality\": \"BRITISH\",\n  \"date_of_birth\": \"19 AUG / AUG 73\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"04 JUL / JUL 18\",\n  \"date_of_expiry\": \"04 JUL / JUL 28\",\n  \"authority\": \"HMPO\",\n  \"mrz_line1\": \"P<GBPANGELAZOE<SMITH\",\n  \"mrz_line2\": \"9990727964GBR7308196F2807041\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "passport_02",
+    "image": "data\\images\\passport_02.png",
+    "filename": "passport_02.png",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"M12345678\",\n  \"surname\": \"YEO\",\n  \"given_names\": \"HYUNJU\",\n  \"nationality\": \"KOREA\",\n  \"date_of_birth\": \"02 NOV 1989\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"12 DEC 2014\",\n  \"date_of_expiry\": \"11 DEC 2024\",\n  \"authority\": \"REPUBLIC OF KOREA\",\n  \"mrz_line1\": \"PKOYEOEY\",\n  \"mrz_line2\": \"HYUNJUC\"\n}\n```",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/passport_02.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"M12345678\",\n  \"surname\": \"YEO\",\n  \"given_names\": \"HYUNJU\",\n  \"nationality\": \"KOREA\",\n  \"date_of_birth\": \"02 NOV 1989\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"12 DEC 2014\",\n  \"date_of_expiry\": \"11 DEC 2024\",\n  \"authority\": \"REPUBLIC OF KOREA\",\n  \"mrz_line1\": \"PKOYEOEY\",\n  \"mrz_line2\": \"HYUNJUC\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "passport_02_aug1",
+    "image": "data\\augmented\\passport_02_aug1.png",
+    "filename": "passport_02_aug1.png",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"M12345678\",\n  \"surname\": \"YEO\",\n  \"given_names\": \"HYUNJU\",\n  \"nationality\": \"KOREA\",\n  \"date_of_birth\": \"02 NOV 1989\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"12 DEC 2014\",\n  \"date_of_expiry\": \"11 DEC 2024\",\n  \"authority\": \"REPUBLIC OF KOREA\",\n  \"mrz_line1\": \"PKOYEOEY\",\n  \"mrz_line2\": \"HYUNJUC\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "passport_02.png",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/passport_02_aug1.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"M12345678\",\n  \"surname\": \"YEO\",\n  \"given_names\": \"HYUNJU\",\n  \"nationality\": \"KOREA\",\n  \"date_of_birth\": \"02 NOV 1989\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"12 DEC 2014\",\n  \"date_of_expiry\": \"11 DEC 2024\",\n  \"authority\": \"REPUBLIC OF KOREA\",\n  \"mrz_line1\": \"PKOYEOEY\",\n  \"mrz_line2\": \"HYUNJUC\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "passport_02_aug2",
+    "image": "data\\augmented\\passport_02_aug2.png",
+    "filename": "passport_02_aug2.png",
+    "document_type": "passport",
+    "label": "```json\n{\n  \"passport_no\": \"M12345678\",\n  \"surname\": \"YEO\",\n  \"given_names\": \"HYUNJU\",\n  \"nationality\": \"KOREA\",\n  \"date_of_birth\": \"02 NOV 1989\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"12 DEC 2014\",\n  \"date_of_expiry\": \"11 DEC 2024\",\n  \"authority\": \"REPUBLIC OF KOREA\",\n  \"mrz_line1\": \"PKOYEOEY\",\n  \"mrz_line2\": \"HYUNJUC\"\n}\n```",
+    "is_augmented": true,
+    "source_image": "passport_02.png",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/passport_02_aug2.png"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this passport document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "```json\n{\n  \"passport_no\": \"M12345678\",\n  \"surname\": \"YEO\",\n  \"given_names\": \"HYUNJU\",\n  \"nationality\": \"KOREA\",\n  \"date_of_birth\": \"02 NOV 1989\",\n  \"sex\": \"F\",\n  \"date_of_issue\": \"12 DEC 2014\",\n  \"date_of_expiry\": \"11 DEC 2024\",\n  \"authority\": \"REPUBLIC OF KOREA\",\n  \"mrz_line1\": \"PKOYEOEY\",\n  \"mrz_line2\": \"HYUNJUC\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_15",
+    "image": "data\\images\\hotel_confirm_15.jpg",
+    "filename": "hotel_confirm_15.jpg",
+    "document_type": "hotel_booking",
+    "label": "To extract the hotel booking information in JSON format, we need to identify the relevant fields in the image and format them accordingly. Here is the extracted JSON data:\n\n```json\n{\n  \"booking_id\": \"123456789\",\n  \"guest_name\": \"John Doe\",\n  \"property\": {\n    \"name\": \"The Inn at the Falls\",\n    \"address\": \"123 Main St, Anytown, USA\"\n  },\n  \"check_in_date\": \"2023-04-01\",\n  \"check_out_date\": \"2023-04-05\",\n  \"room_type\": \"Standard\",\n  \"total_price\": \"$125.00\",\n  \"payment_info\": \"Visa\"\n}\n```\n\nThis JSON object includes the booking ID, guest name, property details, check-in and check-out dates, room type, total price, and payment information.",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/images/hotel_confirm_15.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "To extract the hotel booking information in JSON format, we need to identify the relevant fields in the image and format them accordingly. Here is the extracted JSON data:\n\n```json\n{\n  \"booking_id\": \"123456789\",\n  \"guest_name\": \"John Doe\",\n  \"property\": {\n    \"name\": \"The Inn at the Falls\",\n    \"address\": \"123 Main St, Anytown, USA\"\n  },\n  \"check_in_date\": \"2023-04-01\",\n  \"check_out_date\": \"2023-04-05\",\n  \"room_type\": \"Standard\",\n  \"total_price\": \"$125.00\",\n  \"payment_info\": \"Visa\"\n}\n```\n\nThis JSON object includes the booking ID, guest name, property details, check-in and check-out dates, room type, total price, and payment information."
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_15_aug1",
+    "image": "data\\augmented\\hotel_confirm_15_aug1.jpg",
+    "filename": "hotel_confirm_15_aug1.jpg",
+    "document_type": "hotel_booking",
+    "label": "To extract the hotel booking information in JSON format, we need to identify the relevant fields in the image and format them accordingly. Here is the extracted JSON data:\n\n```json\n{\n  \"booking_id\": \"123456789\",\n  \"guest_name\": \"John Doe\",\n  \"property\": {\n    \"name\": \"The Inn at the Falls\",\n    \"address\": \"123 Main St, Anytown, USA\"\n  },\n  \"check_in_date\": \"2023-04-01\",\n  \"check_out_date\": \"2023-04-05\",\n  \"room_type\": \"Standard\",\n  \"total_price\": \"$125.00\",\n  \"payment_info\": \"Visa\"\n}\n```\n\nThis JSON object includes the booking ID, guest name, property details, check-in and check-out dates, room type, total price, and payment information.",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_15.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_15_aug1.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "To extract the hotel booking information in JSON format, we need to identify the relevant fields in the image and format them accordingly. Here is the extracted JSON data:\n\n```json\n{\n  \"booking_id\": \"123456789\",\n  \"guest_name\": \"John Doe\",\n  \"property\": {\n    \"name\": \"The Inn at the Falls\",\n    \"address\": \"123 Main St, Anytown, USA\"\n  },\n  \"check_in_date\": \"2023-04-01\",\n  \"check_out_date\": \"2023-04-05\",\n  \"room_type\": \"Standard\",\n  \"total_price\": \"$125.00\",\n  \"payment_info\": \"Visa\"\n}\n```\n\nThis JSON object includes the booking ID, guest name, property details, check-in and check-out dates, room type, total price, and payment information."
+      }
+    ]
+  },
+  {
+    "id": "hotel_confirm_15_aug2",
+    "image": "data\\augmented\\hotel_confirm_15_aug2.jpg",
+    "filename": "hotel_confirm_15_aug2.jpg",
+    "document_type": "hotel_booking",
+    "label": "To extract the hotel booking information in JSON format, we need to identify the relevant fields in the image and format them accordingly. Here is the extracted JSON data:\n\n```json\n{\n  \"booking_id\": \"123456789\",\n  \"guest_name\": \"John Doe\",\n  \"property\": {\n    \"name\": \"The Inn at the Falls\",\n    \"address\": \"123 Main St, Anytown, USA\"\n  },\n  \"check_in_date\": \"2023-04-01\",\n  \"check_out_date\": \"2023-04-05\",\n  \"room_type\": \"Standard\",\n  \"total_price\": \"$125.00\",\n  \"payment_info\": \"Visa\"\n}\n```\n\nThis JSON object includes the booking ID, guest name, property details, check-in and check-out dates, room type, total price, and payment information.",
+    "is_augmented": true,
+    "source_image": "hotel_confirm_15.jpg",
+    "conversations": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "image",
+            "image": "data/augmented/hotel_confirm_15_aug2.jpg"
+          },
+          {
+            "type": "text",
+            "text": "Extract all information from this hotel_booking document in JSON format."
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "To extract the hotel booking information in JSON format, we need to identify the relevant fields in the image and format them accordingly. Here is the extracted JSON data:\n\n```json\n{\n  \"booking_id\": \"123456789\",\n  \"guest_name\": \"John Doe\",\n  \"property\": {\n    \"name\": \"The Inn at the Falls\",\n    \"address\": \"123 Main St, Anytown, USA\"\n  },\n  \"check_in_date\": \"2023-04-01\",\n  \"check_out_date\": \"2023-04-05\",\n  \"room_type\": \"Standard\",\n  \"total_price\": \"$125.00\",\n  \"payment_info\": \"Visa\"\n}\n```\n\nThis JSON object includes the booking ID, guest name, property details, check-in and check-out dates, room type, total price, and payment information."
+      }
+    ]
+  }
+]

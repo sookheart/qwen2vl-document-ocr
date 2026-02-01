@@ -1,0 +1,341 @@
+[
+  {
+    "image": "data/images/passport_05.png",
+    "ground_truth": {
+      "passport_no": "P00040973",
+      "surname": "HARGEISA",
+      "given_names": "MUSTAFE",
+      "nationality": "Somaliland",
+      "date_of_birth": "01 JAN 2000",
+      "sex": "M",
+      "date_of_issue": "18 OCT 2023",
+      "date_of_expiry": "17 OCT 2028",
+      "authority": "Somaliland Immigration",
+      "mrz_line1": "P<RSLSOMALILAND<SPECIMEN< MUSTAFE",
+      "mrz_line2": "P00040973RSLO001018M2810179000003342"
+    }
+  },
+  {
+    "image": "data/augmented/passport_05_aug1.png",
+    "ground_truth": {
+      "passport_no": "P00040973",
+      "surname": "HARGEISA",
+      "given_names": "MUSTAFE",
+      "nationality": "Somaliland",
+      "date_of_birth": "01 JAN 2000",
+      "sex": "M",
+      "date_of_issue": "18 OCT 2023",
+      "date_of_expiry": "17 OCT 2028",
+      "authority": "Somaliland Immigration",
+      "mrz_line1": "P<RSLSOMALILAND<SPECIMEN< MUSTAFE",
+      "mrz_line2": "P00040973RSLO001018M2810179000003342"
+    }
+  },
+  {
+    "image": "data/augmented/passport_05_aug2.png",
+    "ground_truth": {
+      "passport_no": "P00040973",
+      "surname": "HARGEISA",
+      "given_names": "MUSTAFE",
+      "nationality": "Somaliland",
+      "date_of_birth": "01 JAN 2000",
+      "sex": "M",
+      "date_of_issue": "18 OCT 2023",
+      "date_of_expiry": "17 OCT 2028",
+      "authority": "Somaliland Immigration",
+      "mrz_line1": "P<RSLSOMALILAND<SPECIMEN< MUSTAFE",
+      "mrz_line2": "P00040973RSLO001018M2810179000003342"
+    }
+  },
+  {
+    "image": "data/images/passport_07.png",
+    "ground_truth": {
+      "passport_no": "E012345678",
+      "surname": "CHANG",
+      "given_names": "MEIFEN",
+      "nationality": "CHINESE",
+      "date_of_birth": "05 NOV 1985",
+      "sex": "F",
+      "date_of_issue": "06 04 2016",
+      "date_of_expiry": "03 04 2026",
+      "authority": "MPS Exit & Entry Administration",
+      "mrz_line1": "E012345678",
+      "mrz_line2": "CHN1234567A1234567ABCD1234567",
+      "mrz_line3": "12345678",
+      "mrz_line4": "CHN1234567A1234567ABCD1234567"
+    }
+  },
+  {
+    "image": "data/augmented/passport_07_aug1.png",
+    "ground_truth": {
+      "passport_no": "E012345678",
+      "surname": "CHANG",
+      "given_names": "MEIFEN",
+      "nationality": "CHINESE",
+      "date_of_birth": "05 NOV 1985",
+      "sex": "F",
+      "date_of_issue": "06 04 2016",
+      "date_of_expiry": "03 04 2026",
+      "authority": "MPS Exit & Entry Administration",
+      "mrz_line1": "E012345678",
+      "mrz_line2": "CHN1234567A1234567ABCD1234567",
+      "mrz_line3": "12345678",
+      "mrz_line4": "CHN1234567A1234567ABCD1234567"
+    }
+  },
+  {
+    "image": "data/augmented/passport_07_aug2.png",
+    "ground_truth": {
+      "passport_no": "E012345678",
+      "surname": "CHANG",
+      "given_names": "MEIFEN",
+      "nationality": "CHINESE",
+      "date_of_birth": "05 NOV 1985",
+      "sex": "F",
+      "date_of_issue": "06 04 2016",
+      "date_of_expiry": "03 04 2026",
+      "authority": "MPS Exit & Entry Administration",
+      "mrz_line1": "E012345678",
+      "mrz_line2": "CHN1234567A1234567ABCD1234567",
+      "mrz_line3": "12345678",
+      "mrz_line4": "CHN1234567A1234567ABCD1234567"
+    }
+  },
+  {
+    "image": "data/images/hotel_confirm_13.jpg",
+    "ground_truth": {
+      "booking_id": "2159.216.372",
+      "guest_name": "Rintu Saha",
+      "property": {
+        "name": "Golden Gate China Town Hotel",
+        "address": "No.129, Lanmadaw Road, Lanmadaw Township, Yangon downtown, 11111 Yangon, Myanmar"
+      },
+      "check_in_date": "22 APRIL",
+      "check_out_date": "30 APRIL",
+      "room_type": "Deluxe Twin Room",
+      "total_price": "17,830 USD",
+      "payment_info": "Visa, Mastercard, JCB",
+      "currency": "USD",
+      "exchange_rate": "1 USD = 16.96 INR",
+      "additional_info": "No additional supplements are added in this total.",
+      "hotel_policies": {
+        "guest_parking": "Free private parking is possible on site (reservation is not needed).",
+        "wifi": "WiFi is available in all areas and is free of charge."
+      }
+    }
+  },
+  {
+    "image": "data/augmented/hotel_confirm_13_aug1.jpg",
+    "ground_truth": {
+      "booking_id": "2159.216.372",
+      "guest_name": "Rintu Saha",
+      "property": {
+        "name": "Golden Gate China Town Hotel",
+        "address": "No.129, Lanmadaw Road, Lanmadaw Township, Yangon downtown, 11111 Yangon, Myanmar"
+      },
+      "check_in_date": "22 APRIL",
+      "check_out_date": "30 APRIL",
+      "room_type": "Deluxe Twin Room",
+      "total_price": "17,830 USD",
+      "payment_info": "Visa, Mastercard, JCB",
+      "currency": "USD",
+      "exchange_rate": "1 USD = 16.96 INR",
+      "additional_info": "No additional supplements are added in this total.",
+      "hotel_policies": {
+        "guest_parking": "Free private parking is possible on site (reservation is not needed).",
+        "wifi": "WiFi is available in all areas and is free of charge."
+      }
+    }
+  },
+  {
+    "image": "data/augmented/hotel_confirm_13_aug2.jpg",
+    "ground_truth": {
+      "booking_id": "2159.216.372",
+      "guest_name": "Rintu Saha",
+      "property": {
+        "name": "Golden Gate China Town Hotel",
+        "address": "No.129, Lanmadaw Road, Lanmadaw Township, Yangon downtown, 11111 Yangon, Myanmar"
+      },
+      "check_in_date": "22 APRIL",
+      "check_out_date": "30 APRIL",
+      "room_type": "Deluxe Twin Room",
+      "total_price": "17,830 USD",
+      "payment_info": "Visa, Mastercard, JCB",
+      "currency": "USD",
+      "exchange_rate": "1 USD = 16.96 INR",
+      "additional_info": "No additional supplements are added in this total.",
+      "hotel_policies": {
+        "guest_parking": "Free private parking is possible on site (reservation is not needed).",
+        "wifi": "WiFi is available in all areas and is free of charge."
+      }
+    }
+  },
+  {
+    "image": "data/images/airplane_ticket_02.png",
+    "ground_truth": {
+      "airline": "Airline Name",
+      "passenger_name": "John Doe",
+      "flight_number": "F254",
+      "seat": "12A",
+      "gate": "02",
+      "departure": {
+        "airport_code": "JFK",
+        "city": "New York",
+        "date": "June 17, 2025",
+        "time": "08:30 AM"
+      },
+      "arrival": {
+        "airport_code": "DXB",
+        "city": "Dubai",
+        "date": "June 17, 2025",
+        "time": "11:30 PM"
+      },
+      "booking_reference": "1234567890",
+      "confirmation_code": "XYZ12345678"
+    }
+  },
+  {
+    "image": "data/augmented/airplane_ticket_02_aug1.png",
+    "ground_truth": {
+      "airline": "Airline Name",
+      "passenger_name": "John Doe",
+      "flight_number": "F254",
+      "seat": "12A",
+      "gate": "02",
+      "departure": {
+        "airport_code": "JFK",
+        "city": "New York",
+        "date": "June 17, 2025",
+        "time": "08:30 AM"
+      },
+      "arrival": {
+        "airport_code": "DXB",
+        "city": "Dubai",
+        "date": "June 17, 2025",
+        "time": "11:30 PM"
+      },
+      "booking_reference": "1234567890",
+      "confirmation_code": "XYZ12345678"
+    }
+  },
+  {
+    "image": "data/augmented/airplane_ticket_02_aug2.png",
+    "ground_truth": {
+      "airline": "Airline Name",
+      "passenger_name": "John Doe",
+      "flight_number": "F254",
+      "seat": "12A",
+      "gate": "02",
+      "departure": {
+        "airport_code": "JFK",
+        "city": "New York",
+        "date": "June 17, 2025",
+        "time": "08:30 AM"
+      },
+      "arrival": {
+        "airport_code": "DXB",
+        "city": "Dubai",
+        "date": "June 17, 2025",
+        "time": "11:30 PM"
+      },
+      "booking_reference": "1234567890",
+      "confirmation_code": "XYZ12345678"
+    }
+  },
+  {
+    "image": "data/images/passport_01.png",
+    "ground_truth": {
+      "passport_no": "M91906698",
+      "surname": "HONG",
+      "given_names": "GILDONG",
+      "nationality": "KOREA",
+      "date_of_birth": "01 JAN 1988",
+      "sex": "M",
+      "date_of_issue": "21 DEC 2020",
+      "date_of_expiry": "21 DEC 2030",
+      "authority": "REPUBLIC OF KOREA",
+      "mrz_line1": "PMKORHONG",
+      "mrz_line2": "GILDONG"
+    }
+  },
+  {
+    "image": "data/augmented/passport_01_aug1.png",
+    "ground_truth": {
+      "passport_no": "M91906698",
+      "surname": "HONG",
+      "given_names": "GILDONG",
+      "nationality": "KOREA",
+      "date_of_birth": "01 JAN 1988",
+      "sex": "M",
+      "date_of_issue": "21 DEC 2020",
+      "date_of_expiry": "21 DEC 2030",
+      "authority": "REPUBLIC OF KOREA",
+      "mrz_line1": "PMKORHONG",
+      "mrz_line2": "GILDONG"
+    }
+  },
+  {
+    "image": "data/augmented/passport_01_aug2.png",
+    "ground_truth": {
+      "passport_no": "M91906698",
+      "surname": "HONG",
+      "given_names": "GILDONG",
+      "nationality": "KOREA",
+      "date_of_birth": "01 JAN 1988",
+      "sex": "M",
+      "date_of_issue": "21 DEC 2020",
+      "date_of_expiry": "21 DEC 2030",
+      "authority": "REPUBLIC OF KOREA",
+      "mrz_line1": "PMKORHONG",
+      "mrz_line2": "GILDONG"
+    }
+  },
+  {
+    "image": "data/images/hotel_confirm_09.jpg",
+    "ground_truth": {
+      "booking_id": "2906220090357",
+      "guest_name": "Mr. jaikanth Dr",
+      "property": {
+        "name": "Hotel Aruna International",
+        "address": "22, Raja Bather St, behind Naidu Hall, Pondy Bazaar, Parthasarathi Puram, T. Nagar, Chennai, Tamil Nadu 600017, Chennai 600017"
+      },
+      "check_in_date": "30 Jun",
+      "check_out_date": "01 Jul",
+      "room_type": "Deluxe Double AC Room",
+      "total_price": "Rs.1,593",
+      "payment_info": "Rs.88"
+    }
+  },
+  {
+    "image": "data/augmented/hotel_confirm_09_aug1.jpg",
+    "ground_truth": {
+      "booking_id": "2906220090357",
+      "guest_name": "Mr. jaikanth Dr",
+      "property": {
+        "name": "Hotel Aruna International",
+        "address": "22, Raja Bather St, behind Naidu Hall, Pondy Bazaar, Parthasarathi Puram, T. Nagar, Chennai, Tamil Nadu 600017, Chennai 600017"
+      },
+      "check_in_date": "30 Jun",
+      "check_out_date": "01 Jul",
+      "room_type": "Deluxe Double AC Room",
+      "total_price": "Rs.1,593",
+      "payment_info": "Rs.88"
+    }
+  },
+  {
+    "image": "data/augmented/hotel_confirm_09_aug2.jpg",
+    "ground_truth": {
+      "booking_id": "2906220090357",
+      "guest_name": "Mr. jaikanth Dr",
+      "property": {
+        "name": "Hotel Aruna International",
+        "address": "22, Raja Bather St, behind Naidu Hall, Pondy Bazaar, Parthasarathi Puram, T. Nagar, Chennai, Tamil Nadu 600017, Chennai 600017"
+      },
+      "check_in_date": "30 Jun",
+      "check_out_date": "01 Jul",
+      "room_type": "Deluxe Double AC Room",
+      "total_price": "Rs.1,593",
+      "payment_info": "Rs.88"
+    }
+  }
+]

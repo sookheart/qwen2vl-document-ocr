@@ -1,0 +1,58 @@
+[
+  {
+    "document_type": "passport",
+    "image_path": "data/images/passport_02.png",
+    "extracted_data": {
+      "passport_no": "M12345678",
+      "surname": "HYUNJU",
+      "given_names": "HYUNJUC",
+      "nationality": "KOREA",
+      "date_of_birth": "02 NOV 1989",
+      "sex": "F",
+      "date_of_issue": "12 DEC 2014",
+      "date_of_expiry": "11 NOV 2024",
+      "authority": "REPUBLIC OF KOREA"
+    }
+  },
+  {
+    "document_type": "airline_ticket",
+    "image_path": "data/images/airplane_ticket_04.jpg",
+    "extracted_data": {
+      "airline": "AirAsia",
+      "passenger_name": "Minwoong Lee",
+      "flight_number": "D7 509",
+      "seat": "29B",
+      "gate": "123",
+      "departure": {
+        "airport_code": "ICN",
+        "city": "Seoul",
+        "date": "25 12월 2025",
+        "time": "14:00"
+      },
+      "arrival": {
+        "airport_code": "KUL",
+        "city": "Kuala Lumpur",
+        "date": "25 12월 2025",
+        "time": "14:00"
+      },
+      "booking_reference": "ZDII2G",
+      "confirmation_code": "199"
+    }
+  },
+  {
+    "document_type": "hotel_booking",
+    "image_path": "data/images/hotel_confirm_01.png",
+    "extracted_data": {
+      "booking_id": "615838684",
+      "guest_name": "LEE MINWOONG",
+      "property": {
+        "name": "Sokcho Padosori Pension",
+        "address": "41, Cheonghohaean-gil, Sokcho-si, Gangwon-do, Sokcho-si, South Korea, 24886"
+      },
+      "check_in_date": "August 23, 2021",
+      "check_out_date": "August 24, 2021",
+      "room_type": "Couple Room 403 (Ocean View)",
+      "total_price": "000.00"
+    }
+  }
+]
